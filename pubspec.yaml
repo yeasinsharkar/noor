@@ -1,7 +1,7 @@
 name: noor
 description: "NOOR (نور) — Your Complete Islamic Companion. Offline-first Quran, prayer, Salah academy, dua, dhikr, hadith and worship tracking in Bangla + English."
 publish_to: 'none'
-version: 0.4.0+4
+version: 0.4.1+5
 
 environment:
   sdk: ^3.0.0

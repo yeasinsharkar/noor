@@ -21,33 +21,36 @@ jobs:
         with:
           channel: stable
           cache: true
-      - name: Flutter version
-        run: flutter --version
-      - name: Install dependencies
-        run: flutter pub get
-      - name: Analyze
-        run: flutter analyze --no-fatal-infos
-      - name: Test
-        run: flutter test
+      - name: Read version
+        id: ver
+        run: echo "version=$(grep '^version:' pubspec.yaml | sed 's/version: *//;s/+.*//')" >> "$GITHUB_OUTPUT"
+      - run: flutter pub get
+      - run: flutter analyze --no-fatal-infos
+      - run: flutter test
       - name: Build release APK
         run: flutter build apk --release
       - name: Rename APK
-        run: cp build/app/outputs/flutter-apk/app-release.apk NOOR-v0.4.0.apk
-      - name: Upload artifact
-        uses: actions/upload-artifact@v4
+        run: |
+          cp build/app/outputs/flutter-apk/app-release.apk "NOOR-v${{ steps.ver.outputs.version }}.apk"
+          cp build/app/outputs/flutter-apk/app-release.apk NOOR.apk
+      - uses: actions/upload-artifact@v4
         with:
-          name: NOOR-v0.4.0-apk
-          path: NOOR-v0.4.0.apk
+          name: NOOR-apk
+          path: NOOR.apk
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v0.4.0
-          name: NOOR v0.4.0
+          tag_name: v${{ steps.ver.outputs.version }}
+          name: NOOR v${{ steps.ver.outputs.version }}
           body: |
-            NOOR (نور) — Your Complete Islamic Companion v0.4.0
+            NOOR (نور) — Your Complete Islamic Companion
 
-            Android APK (installable). Offline-first Quran (114 surahs, Bangla + English),
-            prayer times + notifications, Qibla compass, Salah Academy, Dua, Dhikr,
-            Hadith, Ramadan, Hajj/Umrah, Arabic learning, Kids mode and more.
+            **Download `NOOR.apk` below and install on Android 7.0+.**
+
+            Offline-first Quran (114 surahs, Bangla + English), prayer times +
+            notifications, Qibla compass, Salah Academy, Dua, Dhikr, Hadith,
+            Ramadan, Hajj/Umrah, Arabic learning, Kids mode and more.
             Default language: Bangla + English together.
-          files: NOOR-v0.4.0.apk
+          files: |
+            NOOR.apk
+            NOOR-v${{ steps.ver.outputs.version }}.apk
