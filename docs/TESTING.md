@@ -168,3 +168,14 @@ unit-tested; UI fallbacks are honest where hardware is absent.
   wallpaper PNG save path, Overpass live query from device, kids
   parent-PIN gate on hardware. Logic is unit-tested; Overpass query
   format follows the public API docs.
+
+## APK build — RESOLVED 2027-01-01 via GitHub Actions
+
+Local Gradle remains blocked in the sandbox (daemon loopback TCP),
+so `.github/workflows/build-apk.yml` builds on GitHub Actions:
+analyze + test + `flutter build apk --release`, publishes
+`NOOR-v0.4.0.apk` to the v0.4.0 GitHub Release. First CI run failed
+on compileSdk (notifications/androidx require 37); fixed with
+`compileSdk = 37`. Second run succeeded; APK verified locally:
+package com.yeasinarafat.noor, version 0.4.0 (4), minSdk 24,
+targetSdk 36, label "NOOR · নূর", signature valid, 60.7 MB.

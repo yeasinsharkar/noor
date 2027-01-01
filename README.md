@@ -1,5 +1,12 @@
 # NOOR (নূর) — Your Complete Islamic Companion
 
+## 📱 Download the Android App
+
+**[⬇️ Download NOOR v0.4.0 APK](https://github.com/yeasinsharkar/noor/releases/download/v0.4.0/NOOR-v0.4.0.apk)**
+
+Or go to the [Releases page](https://github.com/yeasinsharkar/noor/releases) and tap `NOOR-v0.4.0.apk`.
+Install on Android 7.0+ (allow "install from unknown sources" if asked).
+
 Offline-first Islamic companion app in Flutter. **Default language:
 Bangla + English together** (Bangla primary, English secondary),
 switchable to Bangla-only or English-only. Arabic for Quran/dua text.
