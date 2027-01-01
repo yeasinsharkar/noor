@@ -1,0 +1,2822 @@
+{
+ "duas": [
+  {
+   "id": "wake",
+   "cat": "waking",
+   "titleBn": "ঘুম থেকে জাগার দোয়া",
+   "titleEn": "Dua upon waking",
+   "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+   "pron": "আলহামদু লিল্লাহিল্লাযী আহইয়ানা বা'দা মা আমাতানা ওয়া ইলাইহিন নুশূর",
+   "bn": "সমস্ত প্রশংসা আল্লাহর, যিনি আমাদের মৃত্যুর (ঘুমের) পর জীবিত করেছেন এবং তাঁর কাছেই পুনরুত্থান।",
+   "en": "All praise is for Allah who gave us life after death (sleep), and to Him is the resurrection.",
+   "ref": "Sahih al-Bukhari 6324"
+  },
+  {
+   "id": "sleep",
+   "cat": "sleeping",
+   "titleBn": "ঘুমানোর দোয়া",
+   "titleEn": "Dua before sleeping",
+   "ar": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+   "pron": "বিসমিকাল্লাহুম্মা আমূতু ওয়া আহইয়া",
+   "bn": "হে আল্লাহ! আপনার নামেই আমি মৃত্যুবরণ করি (ঘুমাই) ও জীবিত হই (জাগি)।",
+   "en": "In Your name, O Allah, I die and I live.",
+   "ref": "Sahih al-Bukhari 6324"
+  },
+  {
+   "id": "morning",
+   "cat": "morning",
+   "titleBn": "সকালের দোয়া",
+   "titleEn": "Morning dua",
+   "ar": "اللَّهُمَّ بِكَ أَصْبَحْنَا وَبِكَ أَمْسَيْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ",
+   "pron": "আল্লাহুম্মা বিকা আসবাহনা ওয়া বিকা আমসাইনা ওয়া বিকা নাহইয়া ওয়া বিকা নামূতু ওয়া ইলাইকান নুশূর",
+   "bn": "হে আল্লাহ! আপনার সাহায্যেই আমরা সকালে উপনীত হলাম, আপনার সাহায্যেই সন্ধ্যায় উপনীত হই, আপনার সাহায্যেই বাঁচি ও মরি, এবং আপনার কাছেই পুনরুত্থান।",
+   "en": "O Allah, by You we enter the morning and by You we enter the evening; by You we live and by You we die, and to You is the resurrection.",
+   "ref": "Jami at-Tirmidhi 3391"
+  },
+  {
+   "id": "evening",
+   "cat": "evening",
+   "titleBn": "সন্ধ্যার দোয়া",
+   "titleEn": "Evening dua",
+   "ar": "اللَّهُمَّ بِكَ أَمْسَيْنَا وَبِكَ أَصْبَحْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ الْمَصِيرُ",
+   "pron": "আল্লাহুম্মা বিকা আমসাইনা ওয়া বিকা আসবাহনা ওয়া বিকা নাহইয়া ওয়া বিকা নামূতু ওয়া ইলাইকাল মাসীর",
+   "bn": "হে আল্লাহ! আপনার সাহায্যেই আমরা সন্ধ্যায় উপনীত হলাম, আপনার সাহায্যেই সকালে উপনীত হই, আপনার সাহায্যেই বাঁচি ও মরি, এবং আপনার কাছেই প্রত্যাবর্তন।",
+   "en": "O Allah, by You we enter the evening and by You we enter the morning; by You we live and by You we die, and to You is the return.",
+   "ref": "Jami at-Tirmidhi 3391"
+  },
+  {
+   "id": "hasbiyallah",
+   "cat": "morning",
+   "titleBn": "হাসবিয়াল্লাহ (সকাল-সন্ধ্যা)",
+   "titleEn": "Hasbiyallah (morning & evening)",
+   "ar": "حَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
+   "pron": "হাসবিয়াল্লাহু লা ইলাহা ইল্লা হুয়া, আলাইহি তাওয়াক্কালতু ওয়া হুয়া রাব্বুল আরশিল আজীম",
+   "bn": "আল্লাহই আমার জন্য যথেষ্ট; তিনি ছাড়া কোনো উপাস্য নেই। তাঁর উপরই আমি ভরসা করেছি, আর তিনি মহান আরশের রব।",
+   "en": "Allah is sufficient for me; there is no god but He. In Him I put my trust, and He is the Lord of the Mighty Throne.",
+   "ref": "Sunan Abi Dawud 5081 (also Quran 9:129)"
+  },
+  {
+   "id": "eat-start",
+   "cat": "eating",
+   "titleBn": "খাওয়ার শুরুতে",
+   "titleEn": "Before eating",
+   "ar": "بِسْمِ اللَّهِ",
+   "pron": "বিসমিল্লাহ",
+   "bn": "আল্লাহর নামে (শুরু করছি)।",
+   "en": "In the name of Allah.",
+   "ref": "Sunan Abi Dawud 3767; Jami at-Tirmidhi 1858"
+  },
+  {
+   "id": "eat-end",
+   "cat": "eating",
+   "titleBn": "খাওয়ার পরে",
+   "titleEn": "After eating",
+   "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ",
+   "pron": "আলহামদু লিল্লাহিল্লাযী আত'আমানী হাযা ওয়া রাযাকানীহি মিন গাইরি হাওলিম মিন্নী ওয়ালা কুওয়াহ",
+   "bn": "সমস্ত প্রশংসা আল্লাহর, যিনি আমাকে এ খাবার খাওয়ালেন ও রিজিক দিলেন, আমার কোনো ক্ষমতা ও শক্তি ছাড়াই।",
+   "en": "All praise is for Allah who fed me this and provided it for me without any power or strength from me.",
+   "ref": "Jami at-Tirmidhi 3458"
+  },
+  {
+   "id": "leave-home",
+   "cat": "home",
+   "titleBn": "বাসা থেকে বের হওয়ার দোয়া",
+   "titleEn": "Leaving home",
+   "ar": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+   "pron": "বিসমিল্লাহি তাওয়াক্কালতু আলাল্লাহি লা হাওলা ওয়ালা কুওয়াতা ইল্লা বিল্লাহ",
+   "bn": "আল্লাহর নামে বের হচ্ছি; আল্লাহর উপর ভরসা করলাম। আল্লাহ ছাড়া কোনো শক্তি ও ক্ষমতা নেই।",
+   "en": "In the name of Allah, I put my trust in Allah; there is no might nor power except with Allah.",
+   "ref": "Sunan Abi Dawud 5095; Jami at-Tirmidhi 3426"
+  },
+  {
+   "id": "enter-home",
+   "cat": "home",
+   "titleBn": "বাসায় প্রবেশের দোয়া",
+   "titleEn": "Entering home",
+   "ar": "بِسْمِ اللَّهِ وَلَجْنَا وَبِسْمِ اللَّهِ خَرَجْنَا وَعَلَى رَبِّنَا تَوَكَّلْنَا",
+   "pron": "বিসমিল্লাহি ওয়ালাজনা ওয়া বিসমিল্লাহি খারাজনা ওয়া আলা রাব্বিনা তাওয়াক্কালনা",
+   "bn": "আল্লাহর নামে আমরা প্রবেশ করলাম, আল্লাহর নামে বের হলাম এবং আমাদের রবের উপরই ভরসা করলাম।",
+   "en": "In the name of Allah we enter, in the name of Allah we leave, and upon our Lord we rely.",
+   "ref": "Sunan Abi Dawud 5096"
+  },
+  {
+   "id": "enter-mosque",
+   "cat": "mosque",
+   "titleBn": "মসজিদে প্রবেশের দোয়া",
+   "titleEn": "Entering the mosque",
+   "ar": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+   "pron": "আল্লাহুম্মাফতাহ লী আবওয়াবা রাহমাতিক",
+   "bn": "হে আল্লাহ! আমার জন্য আপনার রহমতের দরজাগুলো খুলে দিন।",
+   "en": "O Allah, open for me the doors of Your mercy.",
+   "ref": "Sahih Muslim 713"
+  },
+  {
+   "id": "leave-mosque",
+   "cat": "mosque",
+   "titleBn": "মসজিদ থেকে বের হওয়ার দোয়া",
+   "titleEn": "Leaving the mosque",
+   "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ",
+   "pron": "আল্লাহুম্মা ইন্নী আসআলুকা মিন ফাদলিক",
+   "bn": "হে আল্লাহ! আমি আপনার অনুগ্রহ প্রার্থনা করছি।",
+   "en": "O Allah, I ask You of Your bounty.",
+   "ref": "Sahih Muslim 713"
+  },
+  {
+   "id": "travel",
+   "cat": "travel",
+   "titleBn": "সফরের দোয়া",
+   "titleEn": "Travel dua",
+   "ar": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ",
+   "pron": "সুবহানাল্লাযী সাখখারা লানা হাযা ওয়ামা কুন্না লাহূ মুকরিনীন, ওয়া ইন্না ইলা রাব্বিনা লামুনকালিবূন",
+   "bn": "পবিত্র তিনি, যিনি এটিকে আমাদের অধীন করেছেন, অথচ আমরা এটিকে বশ করতে সক্ষম ছিলাম না; আর নিশ্চয় আমরা আমাদের রবের কাছে প্রত্যাবর্তনকারী।",
+   "en": "Glory to Him who has subjected this to us, and we could not have controlled it; and indeed to our Lord we will return.",
+   "ref": "Sahih Muslim 1342 (also Quran 43:13-14)"
+  },
+  {
+   "id": "illness",
+   "cat": "illness",
+   "titleBn": "অসুস্থতার দোয়া",
+   "titleEn": "Dua for illness",
+   "ar": "اللَّهُمَّ رَبَّ النَّاسِ أَذْهِبِ الْبَأْسَ اشْفِ أَنْتَ الشَّافِي لَا شِفَاءَ إِلَّا شِفَاؤُكَ شِفَاءً لَا يُغَادِرُ سَقَمًا",
+   "pron": "আল্লাহুম্মা রাব্বান নাসি আযহিবিল বা'সা, ইশফি আনতাশ শাফী, লা শিফা'আ ইল্লা শিফা'উকা, শিফা'আন লা ইউগাদিরু সাকামা",
+   "bn": "হে আল্লাহ, মানুষের রব! কষ্ট দূর করে দিন, আরোগ্য দান করুন — আপনিই আরোগ্যদাতা। আপনার আরোগ্য ছাড়া কোনো আরোগ্য নেই; এমন আরোগ্য দিন যা কোনো রোগ বাকি রাখে না।",
+   "en": "O Allah, Lord of mankind, remove the harm and heal; You are the Healer. There is no healing except Your healing, a healing that leaves no illness.",
+   "ref": "Sahih al-Bukhari 5743"
+  },
+  {
+   "id": "anxiety",
+   "cat": "anxiety",
+   "titleBn": "দুশ্চিন্তা ও কষ্টের দোয়া",
+   "titleEn": "Dua for anxiety and distress",
+   "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ وَالْعَجْزِ وَالْكَسَلِ وَالْبُخْلِ وَالْجُبْنِ وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ",
+   "pron": "আল্লাহুম্মা ইন্নী আঊযু বিকা মিনাল হাম্মি ওয়াল হাযানি ওয়াল আজযি ওয়াল কাসালি ওয়াল বুখলি ওয়াল জুবনি ওয়া দালা'ইদ দাইনি ওয়া গালাবাতির রিজাল",
+   "bn": "হে আল্লাহ! আমি আপনার কাছে আশ্রয় চাই দুশ্চিন্তা ও দুঃখ থেকে, অক্ষমতা ও অলসতা থেকে, কৃপণতা ও কাপুরুষতা থেকে, ঋণের বোঝা ও মানুষের দমন থেকে।",
+   "en": "O Allah, I seek refuge in You from anxiety and sorrow, weakness and laziness, miserliness and cowardice, the burden of debt and being overpowered by men.",
+   "ref": "Sahih al-Bukhari 6369"
+  },
+  {
+   "id": "sayyidul-istighfar",
+   "cat": "forgiveness",
+   "titleBn": "সাইয়্যিদুল ইস্তিগফার",
+   "titleEn": "Sayyidul Istighfar (chief prayer for forgiveness)",
+   "ar": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ خَلَقْتَنِي وَأَنَا عَبْدُكَ وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ وَأَبُوءُ لَكَ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+   "pron": "আল্লাহুম্মা আনতা রাব্বী লা ইলাহা ইল্লা আনতা খালাকতানী ওয়া আনা আবদুকা ওয়া আনা আলা আহদিকা ওয়া ওয়া'দিকা মাসতাতা'তু, আঊযু বিকা মিন শাররি মা সানা'তু, আবূউ লাকা বিনি'মাতিকা আলাইয়্যা ওয়া আবূউ লাকা বিযামবী ফাগফির লী ফাইন্নাহূ লা ইয়াগফিরুয যুনূবা ইল্লা আনতা",
+   "bn": "হে আল্লাহ! আপনি আমার রব, আপনি ছাড়া কোনো উপাস্য নেই। আপনি আমাকে সৃষ্টি করেছেন, আমি আপনার বান্দা। সাধ্যমতো আমি আপনার অঙ্গীকার ও প্রতিশ্রুতির উপর আছি। আমার কৃতকর্মের অনিষ্ট থেকে আপনার কাছে আশ্রয় চাই। আমার উপর আপনার নিয়ামত স্বীকার করছি এবং আমার গুনাহও স্বীকার করছি; আমাকে ক্ষমা করুন, কারণ আপনি ছাড়া গুনাহ ক্ষমা করার কেউ নেই।",
+   "en": "O Allah, You are my Lord; there is no god but You. You created me and I am Your servant, and I keep Your covenant and promise as much as I can. I seek refuge in You from the evil of what I have done. I acknowledge Your blessing upon me and I acknowledge my sin, so forgive me, for none forgives sins except You.",
+   "ref": "Sahih al-Bukhari 6306"
+  },
+  {
+   "id": "clothing",
+   "cat": "clothing",
+   "titleBn": "পোশাক পরার দোয়া",
+   "titleEn": "Dua for wearing clothes",
+   "ar": "الْحَمْدُ لِلَّهِ الَّذِي كَسَانِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ",
+   "pron": "আলহামদু লিল্লাহিল্লাযী কাসানী হাযা ওয়া রাযাকানীহি মিন গাইরি হাওলিম মিন্নী ওয়ালা কুওয়াহ",
+   "bn": "সমস্ত প্রশংসা আল্লাহর, যিনি আমাকে এ পোশাক পরালেন ও রিজিক হিসেবে দিলেন, আমার কোনো ক্ষমতা ও শক্তি ছাড়াই।",
+   "en": "All praise is for Allah who clothed me with this and provided it for me without any power or strength from me.",
+   "ref": "Sunan Abi Dawud 4023"
+  },
+  {
+   "id": "q-2-201",
+   "cat": "quranic",
+   "titleBn": "দুনিয়া ও আখিরাতের কল্যাণ",
+   "titleEn": "Good in this world and the Hereafter",
+   "quranRef": [
+    2,
+    201
+   ],
+   "pron": "রাব্বানা আতিনা ফিদ দুনিয়া হাসানাতাও ওয়া ফিল আখিরাতি হাসানাতাও ওয়া কিনা আযাবান নার",
+   "bn": "হে আমাদের রব! আমাদের দুনিয়াতে কল্যাণ দিন এবং আখিরাতেও কল্যাণ দিন, আর জাহান্নামের শাস্তি থেকে রক্ষা করুন। (অর্থ কুরআন রিডার থেকে)",
+   "en": "Our Lord, give us good in this world and good in the Hereafter, and shield us from the punishment of the Fire. (Translation from Quran reader)",
+   "ref": "Quran 2:201"
+  },
+  {
+   "id": "q-20-114",
+   "cat": "quranic",
+   "titleBn": "জ্ঞান বৃদ্ধির দোয়া",
+   "titleEn": "Dua for increase in knowledge",
+   "quranRef": [
+    20,
+    114
+   ],
+   "pron": "রাব্বি যিদনী ইলমা",
+   "bn": "হে আমার রব! আমার জ্ঞান বৃদ্ধি করে দিন। (অর্থ কুরআন রিডার থেকে)",
+   "en": "My Lord, increase me in knowledge. (Translation from Quran reader)",
+   "ref": "Quran 20:114"
+  },
+  {
+   "id": "q-14-40",
+   "cat": "quranic",
+   "titleBn": "সালাত কায়েমের দোয়া",
+   "titleEn": "Dua to establish prayer",
+   "quranRef": [
+    14,
+    40
+   ],
+   "pron": "রাব্বিজ'আলনী মুকীমাস সালাতি ওয়া মিন যুররিয়্যাতী, রাব্বানা ওয়া তাকাব্বাল দু'আ",
+   "bn": "হে আমার রব! আমাকে ও আমার বংশধরদের সালাত কায়েমকারী করুন; হে আমাদের রব! আমার দোয়া কবুল করুন। (অর্থ কুরআন রিডার থেকে)",
+   "en": "My Lord, make me and my descendants establishers of prayer. Our Lord, accept my supplication. (Translation from Quran reader)",
+   "ref": "Quran 14:40"
+  },
+  {
+   "id": "q-2-255",
+   "cat": "quranic",
+   "titleBn": "আয়াতুল কুরসী",
+   "titleEn": "Ayat al-Kursi",
+   "quranRef": [
+    2,
+    255
+   ],
+   "pron": "আল্লাহু লা ইলাহা ইল্লা হুয়াল হাইয়্যুল কাইয়্যূম… (সম্পূর্ণ আয়াত রিডারে)",
+   "bn": "আল্লাহ, তিনি ছাড়া কোনো উপাস্য নেই; তিনি চিরঞ্জীব, সবকিছুর ধারক। (সম্পূর্ণ অর্থ কুরআন রিডার থেকে)",
+   "en": "Allah — there is no deity except Him, the Ever-Living, the Sustainer of existence. (Full translation in Quran reader)",
+   "ref": "Quran 2:255; virtue: Sahih al-Bukhari 2311"
+  },
+  {
+   "id": "iftar",
+   "cat": "fasting",
+   "titleBn": "ইফতারের দোয়া",
+   "titleEn": "Dua at iftar",
+   "ar": "ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ",
+   "pron": "যাহাবায্ যামাউ ওয়াবতাল্লাতিল উরূকু ওয়া সাবাতাল আজরু ইন শা আল্লাহ",
+   "bn": "পিপাসা দূর হলো, শিরা-উপশিরা সিক্ত হলো এবং ইনশাআল্লাহ সওয়াব সুনিশ্চিত হলো।",
+   "en": "Thirst has gone, the veins are moistened, and the reward is confirmed, if Allah wills.",
+   "ref": "Sunan Abi Dawud 2357 (Hasan)"
+  },
+  {
+   "id": "laylatul-qadr",
+   "cat": "fasting",
+   "titleBn": "লাইলাতুল কদরের দোয়া",
+   "titleEn": "Dua for Laylatul Qadr",
+   "ar": "اللَّهُمَّ إِنَّكَ عَفُوٌّ كَرِيمٌ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+   "pron": "আল্লাহুম্মা ইন্নাকা আফুউন কারীম, তুহিব্বুল আফওয়া ফা‘ফু আন্নী",
+   "bn": "হে আল্লাহ! আপনি ক্ষমাশীল, মহানুভব; আপনি ক্ষমা পছন্দ করেন, সুতরাং আমাকে ক্ষমা করুন।",
+   "en": "O Allah, You are Pardoning and Generous; You love pardon, so pardon me.",
+   "ref": "Jami at-Tirmidhi 3513 (Hasan Sahih)"
+  },
+  {
+   "id": "after-adhan",
+   "cat": "mosque",
+   "titleBn": "আযানের পরের দোয়া",
+   "titleEn": "Dua after the adhan",
+   "ar": "اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ وَالصَّلَاةِ الْقَائِمَةِ آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ",
+   "pron": "আল্লাহুম্মা রব্বা হাযিহিদ দা‘ওয়াতিত তাম্মাহ, ওয়াস সালাতিল কায়িমাহ, আতি মুহাম্মাদানিল ওয়াসীলাতা ওয়াল ফাযীলাহ, ওয়াবআসহু মাকামাম মাহমূদানিল্লাযী ওয়া‘আদতাহ",
+   "bn": "হে আল্লাহ! এই পরিপূর্ণ আহ্বান ও প্রতিষ্ঠিত সালাতের রব, মুহাম্মাদ (সা.)-কে ওসীলা ও মর্যাদা দান করুন এবং তাঁকে সেই প্রশংসিত স্থানে পৌঁছে দিন যার প্রতিশ্রুতি আপনি দিয়েছেন।",
+   "en": "O Allah, Lord of this perfect call and the established prayer, grant Muhammad the wasilah and excellence, and raise him to the praised station You promised him.",
+   "ref": "Sahih al-Bukhari 614"
+  },
+  {
+   "id": "enter-toilet",
+   "cat": "daily",
+   "titleBn": "শৌচাগারে প্রবেশের দোয়া",
+   "titleEn": "Dua entering the toilet",
+   "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+   "pron": "আল্লাহুম্মা ইন্নী আউযু বিকা মিনাল খুবুসি ওয়াল খাবাইস",
+   "bn": "হে আল্লাহ! আমি আপনার কাছে অপবিত্র জিন (পুরুষ ও নারী) থেকে আশ্রয় চাই।",
+   "en": "O Allah, I seek refuge with You from the male and female devils.",
+   "ref": "Sahih al-Bukhari 142"
+  },
+  {
+   "id": "exit-toilet",
+   "cat": "daily",
+   "titleBn": "শৌচাগার থেকে বের হওয়ার দোয়া",
+   "titleEn": "Dua leaving the toilet",
+   "ar": "غُفْرَانَكَ",
+   "pron": "গুফরানাকা",
+   "bn": "(হে আল্লাহ!) আপনার ক্ষমা প্রার্থনা করি।",
+   "en": "I seek Your forgiveness.",
+   "ref": "Jami at-Tirmidhi 7 (Sahih)"
+  },
+  {
+   "id": "rain",
+   "cat": "daily",
+   "titleBn": "বৃষ্টির দোয়া",
+   "titleEn": "Dua when it rains",
+   "ar": "صَيِّبًا نَافِعًا",
+   "pron": "সাইয়্যিবান নাফি‘আন",
+   "bn": "(হে আল্লাহ!) উপকারী প্রবল বৃষ্টি বর্ষণ করুন।",
+   "en": "O Allah, let it be a beneficial downpour.",
+   "ref": "Sahih al-Bukhari 1032"
+  },
+  {
+   "id": "visit-sick",
+   "cat": "illness",
+   "titleBn": "অসুস্থকে দেখতে গিয়ে দোয়া",
+   "titleEn": "Dua when visiting the sick",
+   "ar": "أَذْهِبِ الْبَاسَ رَبَّ النَّاسِ، اشْفِ وَأَنْتَ الشَّافِي لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا",
+   "pron": "আযহিবিল বা’সা রব্বান নাস, ইশফি ওয়া আনতাশ শাফী, লা শিফাআ ইল্লা শিফাউক, শিফাআন লা ইউগাদিরু সাকামা",
+   "bn": "হে মানুষের রব! কষ্ট দূর করে দিন, আরোগ্য দান করুন — আপনিই আরোগ্যদাতা; আপনার আরোগ্য ছাড়া কোনো আরোগ্য নেই, এমন আরোগ্য যা কোনো রোগ অবশিষ্ট রাখে না।",
+   "en": "Remove the harm, O Lord of mankind, and cure — You are the Curer; there is no cure but Yours, a cure that leaves no illness behind.",
+   "ref": "Sahih al-Bukhari 5675"
+  },
+  {
+   "id": "sneeze",
+   "cat": "daily",
+   "titleBn": "হাঁচির দোয়া",
+   "titleEn": "Dua for sneezing",
+   "ar": "الْحَمْدُ لِلَّهِ — يَرْحَمُكَ اللَّهُ — يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ",
+   "pron": "আলহামদু লিল্লাহ — ইয়ারহামুকাল্লাহ — ইয়াহদীকুমুল্লাহু ওয়া ইউসলিহু বালাকুম",
+   "bn": "হাঁচি দিলে বলুন: আলহামদু লিল্লাহ (সমস্ত প্রশংসা আল্লাহর)। শ্রোতা বলবে: ইয়ারহামুকাল্লাহ (আল্লাহ আপনাকে দয়া করুন)। জবাবে বলুন: ইয়াহদীকুমুল্লাহু ওয়া ইউসলিহু বালাকুম (আল্লাহ আপনাদের হিদায়াত দিন ও অবস্থা সংশোধন করুন)।",
+   "en": "When sneezing say Alhamdulillah (all praise is for Allah); the listener replies Yarhamukallah (may Allah have mercy on you); then say Yahdikumullahu wa yuslihu balakum (may Allah guide you and set your affairs right).",
+   "ref": "Sahih al-Bukhari 6224"
+  },
+  {
+   "id": "worry-debt",
+   "cat": "anxiety",
+   "titleBn": "দুশ্চিন্তা ও ঋণ থেকে আশ্রয়",
+   "titleEn": "Refuge from worry and debt",
+   "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ",
+   "pron": "আল্লাহুম্মা ইন্নী আউযু বিকা মিনাল হাম্মি ওয়াল হাযান, ওয়াল আজযি ওয়াল কাসাল, ওয়াল জুবনি ওয়াল বুখল, ওয়া দালা‘ইদ দাইন, ওয়া গালাবাতির রিজাল",
+   "bn": "হে আল্লাহ! আমি আপনার কাছে দুশ্চিন্তা ও দুঃখ, অক্ষমতা ও অলসতা, ভীরুতা ও কৃপণতা, ঋণের বোঝা এবং মানুষের আধিপত্য থেকে আশ্রয় চাই।",
+   "en": "O Allah, I seek refuge with You from worry and grief, incapacity and laziness, cowardice and miserliness, the burden of debt, and being overpowered by men.",
+   "ref": "Sahih al-Bukhari 6369"
+  },
+  {
+   "id": "distress",
+   "cat": "difficulty",
+   "titleBn": "বিপদ-সংকটের দোয়া",
+   "titleEn": "Dua in distress",
+   "ar": "اللَّهُ اللَّهُ رَبِّي لَا أُشْرِكُ بِهِ شَيْئًا",
+   "pron": "আল্লাহু আল্লাহু রব্বী, লা উশরিকু বিহী শাইআন",
+   "bn": "আল্লাহ, আল্লাহই আমার রব; আমি তাঁর সাথে কোনো কিছুকে শরীক করি না।",
+   "en": "Allah, Allah is my Lord; I associate nothing with Him.",
+   "ref": "Sunan Abi Dawud 1525 (Sahih)"
+  },
+  {
+   "id": "q-3-8",
+   "cat": "forgiveness",
+   "titleBn": "হিদায়াতের পর অন্তর স্থির রাখার দোয়া",
+   "titleEn": "Keep our hearts firm (3:8)",
+   "ar": "",
+   "pron": "রব্বানা লা তুযিগ কুলূবানা বা‘দা ইয হাদাইতানা ওয়া হাব লানা মিল্লাদুনকা রহমাহ",
+   "bn": "",
+   "en": "",
+   "quranRef": [
+    3,
+    8
+   ],
+   "ref": "Quran 3:8"
+  },
+  {
+   "id": "q-7-23",
+   "cat": "forgiveness",
+   "titleBn": "আদম (আ.)-এর তওবার দোয়া",
+   "titleEn": "Dua of Adam (7:23)",
+   "ar": "",
+   "pron": "রব্বানা যলামনা আনফুসানা ওয়া ইল্লাম তাগফির লানা ওয়া তারহামনা লানাকূনান্না মিনাল খাসিরীন",
+   "bn": "",
+   "en": "",
+   "quranRef": [
+    7,
+    23
+   ],
+   "ref": "Quran 7:23"
+  },
+  {
+   "id": "q-21-87",
+   "cat": "difficulty",
+   "titleBn": "ইউনুস (আ.)-এর দোয়া",
+   "titleEn": "Dua of Yunus (21:87)",
+   "ar": "",
+   "pron": "লা ইলাহা ইল্লা আনতা সুবহানাকা ইন্নী কুনতু মিনায যালিমীন",
+   "bn": "",
+   "en": "",
+   "quranRef": [
+    21,
+    87
+   ],
+   "ref": "Quran 21:87"
+  },
+  {
+   "id": "q-28-24",
+   "cat": "difficulty",
+   "titleBn": "মূসা (আ.)-এর দোয়া (রিজিক ও সাহায্য)",
+   "titleEn": "Dua of Musa (28:24)",
+   "ar": "",
+   "pron": "রব্বি ইন্নী লিমা আনযালতা ইলাইয়্যা মিন খাইরিন ফাকীর",
+   "bn": "",
+   "en": "",
+   "quranRef": [
+    28,
+    24
+   ],
+   "ref": "Quran 28:24"
+  },
+  {
+   "id": "q-17-24",
+   "cat": "parents",
+   "titleBn": "পিতা-মাতার জন্য দোয়া",
+   "titleEn": "Dua for parents (17:24)",
+   "ar": "",
+   "pron": "রব্বির হামহুমা কামা রব্বাইয়ানী সাগীরা",
+   "bn": "",
+   "en": "",
+   "quranRef": [
+    17,
+    24
+   ],
+   "ref": "Quran 17:24"
+  },
+  {
+   "id": "q-14-41",
+   "cat": "parents",
+   "titleBn": "পিতা-মাতা ও মুমিনদের ক্ষমার দোয়া",
+   "titleEn": "Forgiveness for parents and believers (14:41)",
+   "ar": "",
+   "pron": "রব্বানাগফির লী ওয়া লিওয়ালিদাইয়্যা ওয়া লিলমু’মিনীনা ইয়াওমা ইয়াকূমুল হিসাব",
+   "bn": "",
+   "en": "",
+   "quranRef": [
+    14,
+    41
+   ],
+   "ref": "Quran 14:41"
+  },
+  {
+   "id": "q-25-74",
+   "cat": "parents",
+   "titleBn": "পরিবারের জন্য দোয়া",
+   "titleEn": "Dua for spouse and children (25:74)",
+   "ar": "",
+   "pron": "রব্বানা হাব লানা মিন আযওয়াজিনা ওয়া যুররিয়্যাতিনা কুররাতা আ‘ইউন",
+   "bn": "",
+   "en": "",
+   "quranRef": [
+    25,
+    74
+   ],
+   "ref": "Quran 25:74"
+  },
+  {
+   "id": "q-2-250",
+   "cat": "difficulty",
+   "titleBn": "ধৈর্য ও দৃঢ়তার দোয়া",
+   "titleEn": "Patience and firmness (2:250)",
+   "ar": "",
+   "pron": "রব্বানা আফরিগ আলাইনা সাবরান ওয়া সাব্বিত আকদামানা ওয়ানসুরনা আলাল কাওমিল কাফিরীন",
+   "bn": "",
+   "en": "",
+   "quranRef": [
+    2,
+    250
+   ],
+   "ref": "Quran 2:250"
+  },
+  {
+   "id": "q-18-10",
+   "cat": "difficulty",
+   "titleBn": "আসহাবে কাহাফের দোয়া",
+   "titleEn": "Dua of the youths of the Cave (18:10)",
+   "ar": "",
+   "pron": "রব্বানা আতিনা মিল্লাদুনকা রহমাতান ওয়া হাইয়্যি’ লানা মিন আমরিনা রাশাদা",
+   "bn": "",
+   "en": "",
+   "quranRef": [
+    18,
+    10
+   ],
+   "ref": "Quran 18:10"
+  },
+  {
+   "id": "q-3-147",
+   "cat": "forgiveness",
+   "titleBn": "ক্ষমা ও দৃঢ়তার দোয়া",
+   "titleEn": "Forgiveness and firmness (3:147)",
+   "ar": "",
+   "pron": "রব্বানাগফির লানা যুনূবানা ওয়া ইসরাফানা ফী আমরিনা ওয়া সাব্বিত আকদামানা",
+   "bn": "",
+   "en": "",
+   "quranRef": [
+    3,
+    147
+   ],
+   "ref": "Quran 3:147"
+  },
+  {
+   "id": "q-23-118",
+   "cat": "forgiveness",
+   "titleBn": "ক্ষমা ও দয়ার দোয়া",
+   "titleEn": "Forgive and have mercy (23:118)",
+   "ar": "",
+   "pron": "রব্বিগফির ওয়ারহাম ওয়া আনতা খাইরুর রাহিমীন",
+   "bn": "",
+   "en": "",
+   "quranRef": [
+    23,
+    118
+   ],
+   "ref": "Quran 23:118"
+  },
+  {
+   "id": "q-66-8",
+   "cat": "forgiveness",
+   "titleBn": "নূর পূর্ণ করার দোয়া",
+   "titleEn": "Perfect our light (66:8)",
+   "ar": "",
+   "pron": "রব্বানা আতমিম লানা নূরানা ওয়াগফির লানা",
+   "bn": "",
+   "en": "",
+   "quranRef": [
+    66,
+    8
+   ],
+   "ref": "Quran 66:8"
+  },
+  {
+   "id": "q-59-10",
+   "cat": "gratitude",
+   "titleBn": "পূর্ববর্তী মুমিনদের জন্য দোয়া",
+   "titleEn": "Dua for earlier believers (59:10)",
+   "ar": "",
+   "pron": "রব্বানাগফির লানা ওয়া লিইখওয়ানিনাল্লাযীনা সাবাকূনা বিল ঈমান",
+   "bn": "",
+   "en": "",
+   "quranRef": [
+    59,
+    10
+   ],
+   "ref": "Quran 59:10"
+  },
+  {
+   "id": "q-20-25",
+   "cat": "quranic",
+   "titleBn": "বক্ষ প্রশস্ত করার দোয়া",
+   "titleEn": "Expand my chest (20:25)",
+   "ar": "",
+   "pron": "রব্বিশ রাহ লী সাদরী",
+   "bn": "",
+   "en": "",
+   "quranRef": [
+    20,
+    25
+   ],
+   "ref": "Quran 20:25"
+  }
+ ],
+ "salah": [
+  {
+   "id": "conditions",
+   "titleBn": "সালাতের শর্তসমূহ",
+   "titleEn": "Conditions of Salah",
+   "type": "fard",
+   "bodyBn": "সালাত শুদ্ধ হওয়ার শর্ত: মুসলিম হওয়া, জ্ঞান থাকা, বয়সে পৌঁছা (তাময়ীয), পবিত্রতা (ওযু/গোসল), শরীর-পোশাক-স্থান নাজাসাতমুক্ত থাকা, সতর ঢাকা, ওয়াক্ত হওয়া, কিবলামুখী হওয়া ও নিয়ত করা।",
+   "bodyEn": "Conditions for a valid prayer include: Islam, sanity, age of discernment, ritual purity (wudu/ghusl), cleanliness of body, clothes and place, covering the awrah, the prayer time having entered, facing the qibla, and intention.",
+   "ref": "Fiqh references; Quran 5:6 (purity), 2:144 (qibla), 4:103 (fixed times)"
+  },
+  {
+   "id": "wudu",
+   "titleBn": "ওযু",
+   "titleEn": "Wudu (ablution)",
+   "type": "fard",
+   "bodyBn": "ধাপ: ১) বিসমিল্লাহ বলা, ২) দুই হাত কবজি পর্যন্ত ধোয়া, ৩) কুলি ও নাকে পানি দেওয়া, ৪) মুখ ধোয়া, ৫) দুই হাত কনুইসহ ধোয়া, ৬) মাথা মাসেহ, ৭) দুই পা গোড়ালিসহ ধোয়া। ফরজ অংশসমূহ কুরআন ৫:৬-এ বর্ণিত। ওযুর পরের দোয়া নিচে।",
+   "bodyEn": "Steps: say Bismillah; wash hands to the wrists; rinse mouth and nose; wash the face; wash arms to the elbows; wipe the head; wash feet to the ankles. The obligatory parts are in Quran 5:6. The dua after wudu is below.",
+   "ar": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+   "pron": "আশহাদু আল্লা ইলাহা ইল্লাল্লাহু ওয়াহদাহূ লা শারীকা লাহূ ওয়া আশহাদু আন্না মুহাম্মাদান আবদুহূ ওয়া রাসূলুহূ",
+   "bn": "আমি সাক্ষ্য দিচ্ছি, আল্লাহ ছাড়া কোনো উপাস্য নেই, তিনি এক, তাঁর কোনো শরীক নেই; এবং মুহাম্মাদ (সা.) তাঁর বান্দা ও রাসূল।",
+   "en": "I bear witness that there is no god but Allah alone with no partner, and that Muhammad is His servant and Messenger.",
+   "ref": "Quran 5:6; Sahih Muslim 234"
+  },
+  {
+   "id": "takbir",
+   "titleBn": "তাকবীরে তাহরীমা",
+   "titleEn": "Takbirat al-Ihram",
+   "type": "fard",
+   "bodyBn": "কিবলামুখী দাঁড়িয়ে হাত তুলে 'আল্লাহু আকবার' বলে সালাত শুরু করা। এটি সালাতের রুকন।",
+   "bodyEn": "Standing facing the qibla, raise the hands and begin with 'Allahu Akbar'. This is a pillar (rukn) of the prayer.",
+   "ar": "اللَّهُ أَكْبَرُ",
+   "pron": "আল্লাহু আকবার",
+   "bn": "আল্লাহ সবচেয়ে বড়।",
+   "en": "Allah is the Greatest.",
+   "ref": "Sahih al-Bukhari 735; Sahih Muslim 390"
+  },
+  {
+   "id": "sana",
+   "titleBn": "সানা (ছানা)",
+   "titleEn": "Sana (opening supplication)",
+   "type": "sunnah",
+   "bodyBn": "তাকবীরের পর চুপে সানা পড়া সুন্নাত। বিভিন্ন সহীহ শব্দ এসেছে; একটি প্রসিদ্ধ শব্দ নিচে।",
+   "bodyEn": "Reciting an opening supplication quietly after the takbir is Sunnah. Several authentic wordings exist; a well-known one is below.",
+   "ar": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ وَتَعَالَى جَدُّكَ وَلَا إِلَهَ غَيْرُكَ",
+   "pron": "সুবহানাকাল্লাহুম্মা ওয়া বিহামদিকা ওয়া তাবারাকাসমুকা ওয়া তা'আলা জাদ্দুকা ওয়ালা ইলাহা গাইরুক",
+   "bn": "হে আল্লাহ! আপনি পবিত্র, আপনার প্রশংসাসহ; আপনার নাম বরকতময়, আপনার মর্যাদা সুউচ্চ, আপনি ছাড়া কোনো উপাস্য নেই।",
+   "en": "Glory be to You, O Allah, and praise; blessed is Your name, exalted is Your majesty, and there is no god besides You.",
+   "ref": "Sunan Abi Dawud 776; Jami at-Tirmidhi 242"
+  },
+  {
+   "id": "fatihah",
+   "titleBn": "সূরা আল-ফাতিহা",
+   "titleEn": "Surah Al-Fatihah",
+   "type": "fard",
+   "bodyBn": "প্রতি রাকাতে সূরা ফাতিহা পড়া আবশ্যক। সম্পূর্ণ আরবি ও অর্থ কুরআন রিডারে (সূরা ১) দেখুন। ইমামের পেছনে মুক্তাদির ফাতিহা পড়া নিয়ে মাযহাবসমূহে মতভেদ আছে — নিজের মাযহাব/আলেমের নির্দেশনা অনুসরণ করুন।",
+   "bodyEn": "Reciting Al-Fatihah in every rak'ah is obligatory. Read the full Arabic and translation in the Quran reader (Surah 1). Schools differ on the follower reciting it behind the imam — follow your school/scholar.",
+   "quranRef": [
+    1,
+    1
+   ],
+   "pron": "আলহামদু লিল্লাহি রাব্বিল আলামীন… (সম্পূর্ণ সূরা রিডারে)",
+   "bn": "সমস্ত প্রশংসা আল্লাহর, যিনি সৃষ্টিজগতের রব। (সম্পূর্ণ অর্থ রিডারে)",
+   "en": "All praise is for Allah, Lord of the worlds. (Full translation in reader)",
+   "ref": "Quran 1:1-7; Sahih al-Bukhari 756; Sahih Muslim 394"
+  },
+  {
+   "id": "ruku",
+   "titleBn": "রুকু",
+   "titleEn": "Ruku (bowing)",
+   "type": "fard",
+   "bodyBn": "তাকবীর বলে রুকুতে যাওয়া, পিঠ সোজা রাখা ও প্রশান্তির সাথে তাসবীহ পড়া। রুকু নিজে রুকন; তাসবীহ সুন্নাত/ওয়াজিব নিয়ে মতভেদ আছে।",
+   "bodyEn": "Say the takbir and bow with a straight back, reciting the tasbih calmly. Bowing itself is a pillar; schools differ on the ruling of its tasbih.",
+   "ar": "سُبْحَانَ رَبِّيَ الْعَظِيمِ",
+   "pron": "সুবহানা রাব্বিয়াল আজীম",
+   "bn": "আমার মহান রব পবিত্র।",
+   "en": "Glory be to my Lord, the Most Great.",
+   "ref": "Sahih Muslim 772"
+  },
+  {
+   "id": "tasmi",
+   "titleBn": "তাসমী ও তাহমীদ",
+   "titleEn": "Tasmi and Tahmid (rising from ruku)",
+   "type": "sunnah",
+   "bodyBn": "রুকু থেকে উঠতে 'সামি'আল্লাহু লিমান হামিদাহ' এবং সোজা দাঁড়িয়ে 'রাব্বানা লাকাল হামদ' বলা।",
+   "bodyEn": "Rising from ruku say 'Sami'Allahu liman hamidah', then standing straight say 'Rabbana lakal hamd'.",
+   "ar": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ ۞ رَبَّنَا لَكَ الْحَمْدُ",
+   "pron": "সামি'আল্লাহু লিমান হামিদাহ, রাব্বানা লাকাল হামদ",
+   "bn": "আল্লাহ তাঁর প্রশংসাকারীর প্রশংসা শুনেছেন। হে আমাদের রব! সমস্ত প্রশংসা আপনারই।",
+   "en": "Allah hears whoever praises Him. Our Lord, to You belongs all praise.",
+   "ref": "Sahih al-Bukhari 796; Sahih Muslim 392"
+  },
+  {
+   "id": "sujud",
+   "titleBn": "সিজদা",
+   "titleEn": "Sujud (prostration)",
+   "type": "fard",
+   "bodyBn": "তাকবীর বলে সিজদায় যাওয়া — কপাল-নাক, দুই হাত, দুই হাঁটু ও পায়ের আঙুল মাটিতে রেখে তাসবীহ পড়া। সিজদা রুকন।",
+   "bodyEn": "Prostrate with forehead and nose, both hands, both knees and toes on the ground, reciting the tasbih. Prostration is a pillar.",
+   "ar": "سُبْحَانَ رَبِّيَ الْأَعْلَى",
+   "pron": "সুবহানা রাব্বিয়াল আ'লা",
+   "bn": "আমার সর্বোচ্চ রব পবিত্র।",
+   "en": "Glory be to my Lord, the Most High.",
+   "ref": "Sahih Muslim 772"
+  },
+  {
+   "id": "between-sujud",
+   "titleBn": "দুই সিজদার মাঝের দোয়া",
+   "titleEn": "Dua between the two prostrations",
+   "type": "sunnah",
+   "bodyBn": "প্রথম সিজদা থেকে উঠে বসে এই দোয়া পড়া, তারপর দ্বিতীয় সিজদা।",
+   "bodyEn": "Sit after the first prostration and recite this dua, then perform the second prostration.",
+   "ar": "رَبِّ اغْفِرْ لِي",
+   "pron": "রাব্বিগফির লী",
+   "bn": "হে আমার রব! আমাকে ক্ষমা করুন।",
+   "en": "My Lord, forgive me.",
+   "ref": "Sunan Abi Dawud 874; Sunan Ibn Majah 897"
+  },
+  {
+   "id": "tashahhud",
+   "titleBn": "তাশাহহুদ",
+   "titleEn": "Tashahhud",
+   "type": "wajib",
+   "bodyBn": "দুই রাকাতের পর ও শেষ বৈঠকে তাশাহহুদ পড়া। শেষ বৈঠক রুকন; তাশাহহুদের হুকুম নিয়ে মাযহাবে মতভেদ আছে।",
+   "bodyEn": "Recited in the sitting after two rak'ahs and in the final sitting. The final sitting is a pillar; schools differ on the ruling of the tashahhud wording.",
+   "ar": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+   "pron": "আত-তাহিয়্যাতু লিল্লাহি ওয়াস সালাওয়াতু ওয়াত তাইয়্যিবাত, আসসালামু আলাইকা আইয়্যুহান নাবিয়্যু ওয়া রাহমাতুল্লাহি ওয়া বারাকাতুহূ, আসসালামু আলাইনা ওয়া আলা ইবাদিল্লাহিস সালিহীন, আশহাদু আল্লা ইলাহা ইল্লাল্লাহু ওয়া আশহাদু আন্না মুহাম্মাদান আবদুহূ ওয়া রাসূলুহূ",
+   "bn": "সমস্ত অভিবাদন, সালাত ও পবিত্র বস্তু আল্লাহর জন্য। হে নবী! আপনার উপর শান্তি, আল্লাহর রহমত ও বরকত বর্ষিত হোক। আমাদের উপর ও আল্লাহর নেক বান্দাদের উপর শান্তি বর্ষিত হোক। আমি সাক্ষ্য দিচ্ছি, আল্লাহ ছাড়া কোনো উপাস্য নেই এবং মুহাম্মাদ (সা.) তাঁর বান্দা ও রাসূল।",
+   "en": "All greetings, prayers and pure things are for Allah. Peace be upon you, O Prophet, and Allah's mercy and blessings. Peace be upon us and upon Allah's righteous servants. I bear witness that there is no god but Allah and that Muhammad is His servant and Messenger.",
+   "ref": "Sahih al-Bukhari 831; Sahih Muslim 402"
+  },
+  {
+   "id": "durood",
+   "titleBn": "দরূদে ইবরাহীম",
+   "titleEn": "Durood Ibrahim",
+   "type": "sunnah",
+   "bodyBn": "শেষ বৈঠকে তাশাহহুদের পর দরূদ পড়া। হুকুম নিয়ে মাযহাবে মতভেদ আছে (সুন্নাত/ওয়াজিব)।",
+   "bodyEn": "Recited after the tashahhud in the final sitting. Schools differ on its ruling (sunnah/wajib).",
+   "ar": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ",
+   "pron": "আল্লাহুম্মা সাল্লি আলা মুহাম্মাদিও ওয়া আলা আলি মুহাম্মাদ, কামা সাল্লাইতা আলা ইবরাহীমা ওয়া আলা আলি ইবরাহীম, ইন্নাকা হামীদুম মাজীদ। আল্লাহুম্মা বারিক আলা মুহাম্মাদিও ওয়া আলা আলি মুহাম্মাদ, কামা বারাকতা আলা ইবরাহীমা ওয়া আলা আলি ইবরাহীম, ইন্নাকা হামীদুম মাজীদ",
+   "bn": "হে আল্লাহ! মুহাম্মাদ (সা.) ও তাঁর পরিবারের উপর রহমত বর্ষণ করুন, যেমন ইবরাহীম (আ.) ও তাঁর পরিবারের উপর করেছেন; নিশ্চয় আপনি প্রশংসিত, মহিমান্বিত। হে আল্লাহ! মুহাম্মাদ (সা.) ও তাঁর পরিবারের উপর বরকত দান করুন, যেমন ইবরাহীম (আ.) ও তাঁর পরিবারের উপর করেছেন; নিশ্চয় আপনি প্রশংসিত, মহিমান্বিত।",
+   "en": "O Allah, send blessings upon Muhammad and the family of Muhammad, as You sent blessings upon Ibrahim and the family of Ibrahim; indeed You are Praiseworthy, Glorious. O Allah, bless Muhammad and the family of Muhammad, as You blessed Ibrahim and the family of Ibrahim; indeed You are Praiseworthy, Glorious.",
+   "ref": "Sahih al-Bukhari 3370; Sahih Muslim 406"
+  },
+  {
+   "id": "final-dua",
+   "titleBn": "সালামের আগের দোয়া",
+   "titleEn": "Dua before salam",
+   "type": "sunnah",
+   "bodyBn": "দরূদের পর সালাম ফেরানোর আগে দোয়া করা সুন্নাত। একটি প্রসিদ্ধ দোয়া নিচে।",
+   "bodyEn": "Supplicating after the durood, before the salam, is Sunnah. A well-known dua is below.",
+   "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ جَهَنَّمَ وَمِنْ عَذَابِ الْقَبْرِ وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ",
+   "pron": "আল্লাহুম্মা ইন্নী আঊযু বিকা মিন আযাবি জাহান্নামা ওয়া মিন আযাবিল কাবরি ওয়া মিন ফিতনাতিল মাহইয়া ওয়াল মামাতি ওয়া মিন শাররি ফিতনাতিল মাসীহিদ দাজ্জাল",
+   "bn": "হে আল্লাহ! আমি আপনার কাছে আশ্রয় চাই জাহান্নামের শাস্তি থেকে, কবরের শাস্তি থেকে, জীবন ও মৃত্যুর ফিতনা থেকে এবং মাসীহ দাজ্জালের ফিতনার অনিষ্ট থেকে।",
+   "en": "O Allah, I seek refuge in You from the punishment of Hell, from the punishment of the grave, from the trials of life and death, and from the evil trial of the False Messiah (Dajjal).",
+   "ref": "Sahih Muslim 588"
+  },
+  {
+   "id": "salam",
+   "titleBn": "সালাম",
+   "titleEn": "Salam (ending the prayer)",
+   "type": "fard",
+   "bodyBn": "ডান দিকে ও বাম দিকে মুখ ফিরিয়ে সালাম বলে সালাত শেষ করা।",
+   "bodyEn": "End the prayer by turning the face to the right and then the left with the salam.",
+   "ar": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ",
+   "pron": "আসসালামু আলাইকুম ওয়া রাহমাতুল্লাহ",
+   "bn": "আপনাদের উপর শান্তি ও আল্লাহর রহমত বর্ষিত হোক।",
+   "en": "Peace be upon you and the mercy of Allah.",
+   "ref": "Sahih Muslim 582"
+  }
+ ],
+ "dhikr": [
+  {
+   "id": "subhanallah",
+   "ar": "سُبْحَانَ اللَّهِ",
+   "pron": "সুবহানাল্লাহ",
+   "translit": "SubhanAllah",
+   "bn": "আল্লাহ পবিত্র (সব ত্রুটি থেকে মুক্ত)।",
+   "en": "Glory be to Allah.",
+   "ref": "Quran 37:180; Sahih Muslim 595 (post-prayer)"
+  },
+  {
+   "id": "alhamdulillah",
+   "ar": "الْحَمْدُ لِلَّهِ",
+   "pron": "আলহামদুলিল্লাহ",
+   "translit": "Alhamdulillah",
+   "bn": "সমস্ত প্রশংসা আল্লাহর।",
+   "en": "All praise is for Allah.",
+   "ref": "Quran 1:2; Sahih Muslim 595"
+  },
+  {
+   "id": "allahuakbar",
+   "ar": "اللَّهُ أَكْبَرُ",
+   "pron": "আল্লাহু আকবার",
+   "translit": "Allahu Akbar",
+   "bn": "আল্লাহ সবচেয়ে বড়।",
+   "en": "Allah is the Greatest.",
+   "ref": "Sahih Muslim 595"
+  },
+  {
+   "id": "astaghfirullah",
+   "ar": "أَسْتَغْفِرُ اللَّهَ",
+   "pron": "আস্তাগফিরুল্লাহ",
+   "translit": "Astaghfirullah",
+   "bn": "আমি আল্লাহর কাছে ক্ষমা চাই।",
+   "en": "I seek Allah's forgiveness.",
+   "ref": "Sahih Muslim 591 (after salam)"
+  },
+  {
+   "id": "lailaha",
+   "ar": "لَا إِلَهَ إِلَّا اللَّهُ",
+   "pron": "লা ইলাহা ইল্লাল্লাহ",
+   "translit": "La ilaha illallah",
+   "bn": "আল্লাহ ছাড়া কোনো উপাস্য নেই।",
+   "en": "There is no god but Allah.",
+   "ref": "Quran 37:35; Sahih al-Bukhari 6403"
+  },
+  {
+   "id": "subhanallahi-wa-bihamdihi",
+   "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+   "pron": "সুবহানাল্লাহি ওয়া বিহামদিহী",
+   "translit": "SubhanAllahi wa bihamdihi",
+   "bn": "আল্লাহ পবিত্র এবং তাঁর প্রশংসাসহ।",
+   "en": "Glory be to Allah and praise Him.",
+   "ref": "Sahih al-Bukhari 6405; Sahih Muslim 2692"
+  },
+  {
+   "id": "subhanallahil-azim",
+   "ar": "سُبْحَانَ اللَّهِ الْعَظِيمِ",
+   "pron": "সুবহানাল্লাহিল আজীম",
+   "translit": "SubhanAllahil Azim",
+   "bn": "মহান আল্লাহ পবিত্র।",
+   "en": "Glory be to Allah, the Most Great.",
+   "ref": "Sahih al-Bukhari 6406; Sahih Muslim 2694"
+  },
+  {
+   "id": "hawla",
+   "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+   "pron": "লা হাওলা ওয়ালা কুওয়াতা ইল্লা বিল্লাহ",
+   "translit": "La hawla wa la quwwata illa billah",
+   "bn": "আল্লাহ ছাড়া কোনো শক্তি ও ক্ষমতা নেই।",
+   "en": "There is no might nor power except with Allah.",
+   "ref": "Sahih al-Bukhari 6409; Sahih Muslim 2704"
+  },
+  {
+   "id": "hasbunallah",
+   "ar": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+   "pron": "হাসবুনাল্লাহু ওয়া নি'মাল ওয়াকীল",
+   "translit": "HasbunAllahu wa ni'mal wakeel",
+   "bn": "আল্লাহই আমাদের জন্য যথেষ্ট এবং তিনি উত্তম কর্মবিধায়ক।",
+   "en": "Allah is sufficient for us, and He is the best Disposer of affairs.",
+   "ref": "Quran 3:173; Sahih al-Bukhari 4563"
+  },
+  {
+   "id": "salawat",
+   "ar": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ",
+   "pron": "আল্লাহুম্মা সাল্লি আলা মুহাম্মাদিও ওয়া আলা আলি মুহাম্মাদ",
+   "translit": "Allahumma salli ala Muhammad wa ala ali Muhammad",
+   "bn": "হে আল্লাহ! মুহাম্মাদ (সা.) ও তাঁর পরিবারের উপর রহমত বর্ষণ করুন।",
+   "en": "O Allah, send blessings upon Muhammad and the family of Muhammad.",
+   "ref": "Quran 33:56; Sahih al-Bukhari 3370"
+  }
+ ],
+ "quiz": [
+  {
+   "qBn": "ইসলামের স্তম্ভ কয়টি?",
+   "qEn": "How many pillars does Islam have?",
+   "optsBn": [
+    "৪টি",
+    "৫টি",
+    "৬টি",
+    "৭টি"
+   ],
+   "optsEn": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "ans": 1,
+   "ref": "Sahih al-Bukhari 8",
+   "cat": "hadith",
+   "diff": "easy"
+  },
+  {
+   "qBn": "কুরআনে মোট সূরা কয়টি?",
+   "qEn": "How many surahs are in the Quran?",
+   "optsBn": [
+    "১০০",
+    "১১৪",
+    "১২০",
+    "৯৯"
+   ],
+   "optsEn": [
+    "100",
+    "114",
+    "120",
+    "99"
+   ],
+   "ans": 1,
+   "ref": "Quran (114 surahs)",
+   "cat": "quran",
+   "diff": "easy"
+  },
+  {
+   "qBn": "সবচেয়ে বড় সূরা কোনটি?",
+   "qEn": "Which is the longest surah?",
+   "optsBn": [
+    "আল-ইমরান",
+    "আল-বাকারা",
+    "আন-নিসা",
+    "আল-মায়িদা"
+   ],
+   "optsEn": [
+    "Aal-e-Imran",
+    "Al-Baqarah",
+    "An-Nisa",
+    "Al-Ma'idah"
+   ],
+   "ans": 1,
+   "ref": "Surah 2, 286 ayahs",
+   "cat": "quran",
+   "diff": "easy"
+  },
+  {
+   "qBn": "প্রথম ওহী কোন সূরার আয়াত?",
+   "qEn": "The first revelation was from which surah?",
+   "optsBn": [
+    "আল-ফাতিহা",
+    "আল-আলাক",
+    "আল-মুদ্দাসসির",
+    "ইয়াসীন"
+   ],
+   "optsEn": [
+    "Al-Fatihah",
+    "Al-'Alaq",
+    "Al-Muddaththir",
+    "Ya-Sin"
+   ],
+   "ans": 1,
+   "ref": "Quran 96:1-5; Bukhari 3",
+   "cat": "quran",
+   "diff": "medium"
+  },
+  {
+   "qBn": "দিনে ফরজ সালাত কয় ওয়াক্ত?",
+   "qEn": "How many obligatory daily prayers?",
+   "optsBn": [
+    "৩",
+    "৪",
+    "৫",
+    "৬"
+   ],
+   "optsEn": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "ans": 2,
+   "ref": "Sahih al-Bukhari 46",
+   "cat": "salah",
+   "diff": "easy"
+  },
+  {
+   "qBn": "রমজান হিজরি কততম মাস?",
+   "qEn": "Ramadan is which Hijri month?",
+   "optsBn": [
+    "৭ম",
+    "৮ম",
+    "৯ম",
+    "১০ম"
+   ],
+   "optsEn": [
+    "7th",
+    "8th",
+    "9th",
+    "10th"
+   ],
+   "ans": 2,
+   "ref": "Quran 2:185",
+   "cat": "history",
+   "diff": "easy"
+  },
+  {
+   "qBn": "কিবলা কোন দিকে মুখ করে পড়া হয়?",
+   "qEn": "The qibla faces towards…",
+   "optsBn": [
+    "মসজিদে নববী",
+    "কাবা, মক্কা",
+    "বাইতুল মুকাদ্দাস",
+    "আরাফাত"
+   ],
+   "optsEn": [
+    "Prophet's Mosque",
+    "The Kaaba, Makkah",
+    "Al-Aqsa",
+    "Arafah"
+   ],
+   "ans": 1,
+   "ref": "Quran 2:144",
+   "cat": "salah",
+   "diff": "easy"
+  },
+  {
+   "qBn": "যাকাতের হার (নগদ সম্পদে) সাধারণত কত?",
+   "qEn": "Usual zakat rate on cash wealth?",
+   "optsBn": [
+    "১%",
+    "২.৫%",
+    "৫%",
+    "১০%"
+   ],
+   "optsEn": [
+    "1%",
+    "2.5%",
+    "5%",
+    "10%"
+   ],
+   "ans": 1,
+   "ref": "Fiqh consensus; Abu Dawud 1573",
+   "cat": "hadith",
+   "diff": "medium"
+  },
+  {
+   "qBn": "আয়াতুল কুরসী কোন সূরায়?",
+   "qEn": "Ayat al-Kursi is in which surah?",
+   "optsBn": [
+    "আল-ফাতিহা",
+    "আল-বাকারা",
+    "আল-কাহফ",
+    "আল-মুলক"
+   ],
+   "optsEn": [
+    "Al-Fatihah",
+    "Al-Baqarah",
+    "Al-Kahf",
+    "Al-Mulk"
+   ],
+   "ans": 1,
+   "ref": "Quran 2:255",
+   "cat": "quran",
+   "diff": "easy"
+  },
+  {
+   "qBn": "ঈমানুল মুফাসসালে ফেরেশতাদের প্রতি বিশ্বাস আছে কি?",
+   "qEn": "Does Iman include belief in the angels?",
+   "optsBn": [
+    "হ্যাঁ",
+    "না"
+   ],
+   "optsEn": [
+    "Yes",
+    "No"
+   ],
+   "ans": 0,
+   "ref": "Quran 2:285; Sahih Muslim 8",
+   "cat": "hadith",
+   "diff": "medium"
+  },
+  {
+   "qBn": "হজ কোন হিজরি মাসে?",
+   "qEn": "Hajj is in which Hijri month?",
+   "optsBn": [
+    "রমজান",
+    "শাওয়াল",
+    "জিলকদ",
+    "জিলহজ"
+   ],
+   "optsEn": [
+    "Ramadan",
+    "Shawwal",
+    "Dhul-Qa'dah",
+    "Dhul-Hijjah"
+   ],
+   "ans": 3,
+   "ref": "Quran 2:197",
+   "cat": "history",
+   "diff": "easy"
+  },
+  {
+   "qBn": "সূরা আল-ইখলাসের আয়াত সংখ্যা?",
+   "qEn": "How many ayahs in Surah Al-Ikhlas?",
+   "optsBn": [
+    "৩",
+    "৪",
+    "৫",
+    "৬"
+   ],
+   "optsEn": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "ans": 1,
+   "ref": "Surah 112",
+   "cat": "quran",
+   "diff": "easy"
+  },
+  {
+   "qBn": "'কর্ম নিয়তের উপর নির্ভরশীল' — কোন হাদীস গ্রন্থের প্রথম হাদীস?",
+   "qEn": "'Actions are by intentions' is the first hadith of…",
+   "optsBn": [
+    "সহীহ মুসলিম",
+    "সহীহ বুখারী",
+    "তিরমিযী",
+    "নাসায়ী"
+   ],
+   "optsEn": [
+    "Sahih Muslim",
+    "Sahih al-Bukhari",
+    "Tirmidhi",
+    "Nasa'i"
+   ],
+   "ans": 1,
+   "ref": "Sahih al-Bukhari 1",
+   "cat": "hadith",
+   "diff": "medium"
+  },
+  {
+   "qBn": "জুমুআর সালাত কোন ওয়াক্তের পরিবর্তে?",
+   "qEn": "Jumu'ah prayer replaces which prayer?",
+   "optsBn": [
+    "ফজর",
+    "যোহর",
+    "আসর",
+    "মাগরিব"
+   ],
+   "optsEn": [
+    "Fajr",
+    "Dhuhr",
+    "Asr",
+    "Maghrib"
+   ],
+   "ans": 1,
+   "ref": "Quran 62:9",
+   "cat": "salah",
+   "diff": "easy"
+  },
+  {
+   "qBn": "কুরআন নাযিলের মাস কোনটি?",
+   "qEn": "In which month was the Quran revealed?",
+   "optsBn": [
+    "মুহাররম",
+    "রজব",
+    "রমজান",
+    "জিলহজ"
+   ],
+   "optsEn": [
+    "Muharram",
+    "Rajab",
+    "Ramadan",
+    "Dhul-Hijjah"
+   ],
+   "ans": 2,
+   "ref": "Quran 2:185",
+   "cat": "quran",
+   "diff": "easy"
+  },
+  {
+   "qBn": "কুরআনের সবচেয়ে ছোট সূরা কোনটি?",
+   "qEn": "Which is the shortest surah in the Quran?",
+   "optsBn": [
+    "আল-ইখলাস",
+    "আল-কাউসার",
+    "আল-ফীল",
+    "আন-নাসর"
+   ],
+   "optsEn": [
+    "Al-Ikhlas",
+    "Al-Kawthar",
+    "Al-Fil",
+    "An-Nasr"
+   ],
+   "ans": 1,
+   "ref": "Surah 108 (3 ayahs)",
+   "cat": "quran",
+   "diff": "easy"
+  },
+  {
+   "qBn": "কুরআনের সবচেয়ে দীর্ঘ আয়াত কোন সূরায় আছে?",
+   "qEn": "The longest ayah in the Quran is in which surah?",
+   "optsBn": [
+    "আন-নিসা",
+    "আল-মায়িদা",
+    "আল-বাকারা",
+    "আলে ইমরান"
+   ],
+   "optsEn": [
+    "An-Nisa",
+    "Al-Ma'idah",
+    "Al-Baqarah",
+    "Aal-e-Imran"
+   ],
+   "ans": 2,
+   "ref": "Quran 2:282 (the debt verse)",
+   "cat": "quran",
+   "diff": "hard"
+  },
+  {
+   "qBn": "হাদীস অনুযায়ী পবিত্রতা ঈমানের কত অংশ?",
+   "qEn": "According to the hadith, purity is what part of faith?",
+   "optsBn": [
+    "এক-চতুর্থাংশ",
+    "অর্ধেক",
+    "এক-তৃতীয়াংশ",
+    "পুরোটা"
+   ],
+   "optsEn": [
+    "One quarter",
+    "Half",
+    "One third",
+    "All of it"
+   ],
+   "ans": 1,
+   "ref": "Sahih Muslim 223",
+   "cat": "hadith",
+   "diff": "easy"
+  },
+  {
+   "qBn": "কিয়ামতের দিন আল্লাহ কত শ্রেণির মানুষকে তাঁর ছায়ায় স্থান দেবেন?",
+   "qEn": "How many kinds of people will Allah shade on the Day of Resurrection?",
+   "optsBn": [
+    "পাঁচ",
+    "ছয়",
+    "সাত",
+    "দশ"
+   ],
+   "optsEn": [
+    "Five",
+    "Six",
+    "Seven",
+    "Ten"
+   ],
+   "ans": 2,
+   "ref": "Sahih al-Bukhari 660; Sahih Muslim 1031",
+   "cat": "hadith",
+   "diff": "medium"
+  },
+  {
+   "qBn": "হাদীস অনুযায়ী তোমাদের মধ্যে সর্বোত্তম কে?",
+   "qEn": "According to the hadith, who are the best among you?",
+   "optsBn": [
+    "যে বেশি সম্পদশালী",
+    "যে কুরআন শেখে ও শেখায়",
+    "যে বেশি ভ্রমণ করে",
+    "যে বেশি কথা বলে"
+   ],
+   "optsEn": [
+    "The wealthiest",
+    "Those who learn the Quran and teach it",
+    "Those who travel most",
+    "Those who talk most"
+   ],
+   "ans": 1,
+   "ref": "Sahih al-Bukhari 5027",
+   "cat": "hadith",
+   "diff": "medium"
+  },
+  {
+   "qBn": "কোন কাজ ছাড়া কারো ঈমান পূর্ণ হয় না বলে হাদীসে এসেছে?",
+   "qEn": "According to the hadith, no one's faith is complete until he…",
+   "optsBn": [
+    "নিজের জন্য যা ভালোবাসে, ভাইয়ের জন্যও তা ভালোবাসে",
+    "প্রতিদিন রোজা রাখে",
+    "সব সম্পদ দান করে",
+    "নীরব থাকে"
+   ],
+   "optsEn": [
+    "Loves for his brother what he loves for himself",
+    "Fasts every day",
+    "Gives away all his wealth",
+    "Remains silent"
+   ],
+   "ans": 0,
+   "ref": "Sahih al-Bukhari 13; Sahih Muslim 45",
+   "cat": "hadith",
+   "diff": "hard"
+  },
+  {
+   "qBn": "ফজরের ফরজ সালাত কত রাকাত?",
+   "qEn": "How many rak'ahs is the obligatory Fajr prayer?",
+   "optsBn": [
+    "২",
+    "৩",
+    "৪",
+    "৫"
+   ],
+   "optsEn": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "ans": 0,
+   "ref": "Established Sunnah; Quran 4:103",
+   "cat": "salah",
+   "diff": "easy"
+  },
+  {
+   "qBn": "মাগরিবের ফরজ সালাত কত রাকাত?",
+   "qEn": "How many rak'ahs is the obligatory Maghrib prayer?",
+   "optsBn": [
+    "২",
+    "৪",
+    "৩",
+    "৫"
+   ],
+   "optsEn": [
+    "2",
+    "4",
+    "3",
+    "5"
+   ],
+   "ans": 2,
+   "ref": "Established Sunnah; Quran 4:103",
+   "cat": "salah",
+   "diff": "easy"
+  },
+  {
+   "qBn": "ওযুর বিধান কুরআনের কোন আয়াতে এসেছে?",
+   "qEn": "The ruling of wudu is given in which Quranic verse?",
+   "optsBn": [
+    "২:১৮৩",
+    "৫:৬",
+    "৪:৪৩",
+    "৯:১০৮"
+   ],
+   "optsEn": [
+    "2:183",
+    "5:6",
+    "4:43",
+    "9:108"
+   ],
+   "ans": 1,
+   "ref": "Quran 5:6",
+   "cat": "salah",
+   "diff": "medium"
+  },
+  {
+   "qBn": "জামাতে সালাত একাকী সালাতের চেয়ে কত গুণ বেশি মর্যাদাপূর্ণ?",
+   "qEn": "Prayer in congregation is how many degrees more rewarding than prayer alone?",
+   "optsBn": [
+    "১০",
+    "২০",
+    "২৫",
+    "২৭"
+   ],
+   "optsEn": [
+    "10",
+    "20",
+    "25",
+    "27"
+   ],
+   "ans": 3,
+   "ref": "Sahih al-Bukhari 645; Sahih Muslim 650",
+   "cat": "salah",
+   "diff": "medium"
+  },
+  {
+   "qBn": "প্রতিদিন পাঁচ ওয়াক্ত ফরজ সালাত মোট কত রাকাত?",
+   "qEn": "How many obligatory rak'ahs are there in total each day?",
+   "optsBn": [
+    "১৫",
+    "১৭",
+    "১৯",
+    "২০"
+   ],
+   "optsEn": [
+    "15",
+    "17",
+    "19",
+    "20"
+   ],
+   "ans": 1,
+   "ref": "2+4+4+3+4; established Sunnah; Quran 4:103",
+   "cat": "salah",
+   "diff": "hard"
+  },
+  {
+   "qBn": "সাইয়্যিদুল ইস্তিগফার কীসের দোয়া?",
+   "qEn": "Sayyidul Istighfar is the chief supplication for…",
+   "optsBn": [
+    "রিজিক",
+    "ক্ষমা প্রার্থনা",
+    "সফর",
+    "বৃষ্টি"
+   ],
+   "optsEn": [
+    "Provision",
+    "Seeking forgiveness",
+    "Travel",
+    "Rain"
+   ],
+   "ans": 1,
+   "ref": "Sahih al-Bukhari 6306",
+   "cat": "dua",
+   "diff": "medium"
+  },
+  {
+   "qBn": "দুই সিজদার মাঝে রাসূলুল্লাহ ﷺ কী বলতেন?",
+   "qEn": "What did the Prophet ﷺ say between the two prostrations?",
+   "optsBn": [
+    "রাব্বিগফির লী (হে রব, আমাকে ক্ষমা করুন)",
+    "আলহামদু লিল্লাহ",
+    "সুবহানাল্লাহ",
+    "আল্লাহু আকবার"
+   ],
+   "optsEn": [
+    "Rabbighfir li (My Lord, forgive me)",
+    "Alhamdu lillah",
+    "Subhanallah",
+    "Allahu Akbar"
+   ],
+   "ans": 0,
+   "ref": "Sunan Abi Dawud 874",
+   "cat": "dua",
+   "diff": "hard"
+  },
+  {
+   "qBn": "লাইলাতুল কদরে পড়ার জন্য রাসূলুল্লাহ ﷺ আয়িশা (রা.)-কে কোন দোয়া শিখিয়েছিলেন?",
+   "qEn": "Which dua did the Prophet ﷺ teach Aisha (RA) for Laylatul Qadr?",
+   "optsBn": [
+    "আল্লাহুম্মা ইন্নাকা আফুউন তুহিব্বুল আফওয়া ফা'ফু আন্নী",
+    "রাব্বানা আতিনা ফিদ্দুনিয়া হাসানাহ",
+    "আল্লাহুম্মা বারিক লানা",
+    "লা ইলাহা ইল্লা আন্তা"
+   ],
+   "optsEn": [
+    "Allahumma innaka 'afuwwun tuhibbul-'afwa fa'fu 'anni",
+    "Rabbana atina fid-dunya hasanah",
+    "Allahumma barik lana",
+    "La ilaha illa anta"
+   ],
+   "ans": 0,
+   "ref": "Jami' at-Tirmidhi 3513",
+   "cat": "dua",
+   "diff": "medium"
+  },
+  {
+   "qBn": "আজানের পরের দোয়ায় রাসূলুল্লাহ ﷺ-এর জন্য কী চাওয়া হয়?",
+   "qEn": "In the dua after the adhan, what is asked for the Prophet ﷺ?",
+   "optsBn": [
+    "দীর্ঘ জীবন",
+    "আল-ওয়াসীলা ও আল-ফাদীলা",
+    "সম্পদ",
+    "বিজয়"
+   ],
+   "optsEn": [
+    "Long life",
+    "Al-Wasilah and al-Fadilah",
+    "Wealth",
+    "Victory"
+   ],
+   "ans": 1,
+   "ref": "Sahih al-Bukhari 614",
+   "cat": "dua",
+   "diff": "hard"
+  },
+  {
+   "qBn": "মাছের পেটে ইউনুস (আ.) কোন দোয়া করেছিলেন?",
+   "qEn": "Which dua did Yunus (AS) make inside the fish?",
+   "optsBn": [
+    "রাব্বানা জালামনা আনফুসানা",
+    "লা ইলাহা ইল্লা আন্তা সুবহানাকা ইন্নী কুনতু মিনাজ জালিমীন",
+    "আল্লাহুম্মাগফির লী",
+    "রাব্বিশরাহ লী সাদরী"
+   ],
+   "optsEn": [
+    "Rabbana zalamna anfusana",
+    "La ilaha illa anta, subhanaka, inni kuntu minaz-zalimin",
+    "Allahummaghfir li",
+    "Rabbishrah li sadri"
+   ],
+   "ans": 1,
+   "ref": "Quran 21:87",
+   "cat": "dua",
+   "diff": "easy"
+  },
+  {
+   "qBn": "পিতা-মাতার জন্য কুরআনে শেখানো দোয়ার অর্থ কী?",
+   "qEn": "What does the Quranic dua for parents mean?",
+   "optsBn": [
+    "হে রব, তাঁদের সম্পদ বাড়িয়ে দিন",
+    "হে রব, তাঁদের প্রতি দয়া করুন যেমন তাঁরা শৈশবে আমাকে লালন করেছেন",
+    "হে রব, তাঁদের দীর্ঘ জীবন দিন",
+    "হে রব, তাঁদের সফর সহজ করুন"
+   ],
+   "optsEn": [
+    "My Lord, increase their wealth",
+    "My Lord, have mercy on them as they raised me when I was small",
+    "My Lord, give them long life",
+    "My Lord, ease their journey"
+   ],
+   "ans": 1,
+   "ref": "Quran 17:24",
+   "cat": "dua",
+   "diff": "easy"
+  },
+  {
+   "qBn": "‘রাব্বানা আতিনা ফিদ্দুনিয়া হাসানাহ’ দোয়ায় কী চাওয়া হয়?",
+   "qEn": "In the dua 'Rabbana atina fid-dunya hasanah', what is asked?",
+   "optsBn": [
+    "শুধু দুনিয়ার সম্পদ",
+    "দুনিয়া ও আখিরাতে কল্যাণ এবং জাহান্নামের আজাব থেকে রক্ষা",
+    "শুধু সুস্থতা",
+    "শত্রুর ওপর বিজয়"
+   ],
+   "optsEn": [
+    "Only worldly wealth",
+    "Good in this world and the Hereafter, and protection from the Fire",
+    "Only health",
+    "Victory over enemies"
+   ],
+   "ans": 1,
+   "ref": "Quran 2:201",
+   "cat": "dua",
+   "diff": "easy"
+  },
+  {
+   "qBn": "কোনো গুরুত্বপূর্ণ সিদ্ধান্তের আগে আল্লাহর কাছে কল্যাণ চেয়ে কোন সালাত পড়া হয়?",
+   "qEn": "Which prayer is performed to seek Allah's guidance before an important decision?",
+   "optsBn": [
+    "সালাতুল ইস্তিসকা",
+    "সালাতুল ইস্তিখারা",
+    "সালাতুদ দুহা",
+    "সালাতুল জানাজা"
+   ],
+   "optsEn": [
+    "Salat al-Istisqa",
+    "Salat al-Istikharah",
+    "Salat ad-Duha",
+    "Salat al-Janazah"
+   ],
+   "ans": 1,
+   "ref": "Sahih al-Bukhari 1162",
+   "cat": "dua",
+   "diff": "medium"
+  },
+  {
+   "qBn": "উলুল আজম রাসূল কয়জন?",
+   "qEn": "How many are the Ulul 'Azm (resolute) Messengers?",
+   "optsBn": [
+    "৩",
+    "৪",
+    "৫",
+    "৭"
+   ],
+   "optsEn": [
+    "3",
+    "4",
+    "5",
+    "7"
+   ],
+   "ans": 2,
+   "ref": "Quran 46:35; 33:7 (Nuh, Ibrahim, Musa, Isa, Muhammad ﷺ)",
+   "cat": "prophets",
+   "diff": "hard"
+  },
+  {
+   "qBn": "কোন নবীর সঙ্গে আল্লাহ সরাসরি কথা বলেছেন বলে কুরআনে এসেছে?",
+   "qEn": "With which prophet did Allah speak directly, as stated in the Quran?",
+   "optsBn": [
+    "ইউসুফ (আ.)",
+    "মূসা (আ.)",
+    "দাউদ (আ.)",
+    "সুলাইমান (আ.)"
+   ],
+   "optsEn": [
+    "Yusuf (AS)",
+    "Musa (AS)",
+    "Dawud (AS)",
+    "Sulayman (AS)"
+   ],
+   "ans": 1,
+   "ref": "Quran 4:164",
+   "cat": "prophets",
+   "diff": "easy"
+  },
+  {
+   "qBn": "দাউদ (আ.)-কে কোন কিতাব দেওয়া হয়েছিল?",
+   "qEn": "Which scripture was given to Dawud (AS)?",
+   "optsBn": [
+    "তাওরাত",
+    "ইনজীল",
+    "যাবূর",
+    "কুরআন"
+   ],
+   "optsEn": [
+    "The Tawrat",
+    "The Injil",
+    "The Zabur",
+    "The Quran"
+   ],
+   "ans": 2,
+   "ref": "Quran 4:163",
+   "cat": "prophets",
+   "diff": "easy"
+  },
+  {
+   "qBn": "ইউসুফ (আ.) স্বপ্নে কয়টি তারা দেখেছিলেন?",
+   "qEn": "How many stars did Yusuf (AS) see in his dream?",
+   "optsBn": [
+    "৭টি",
+    "৯টি",
+    "১১টি",
+    "১২টি"
+   ],
+   "optsEn": [
+    "7",
+    "9",
+    "11",
+    "12"
+   ],
+   "ans": 2,
+   "ref": "Quran 12:4",
+   "cat": "prophets",
+   "diff": "medium"
+  },
+  {
+   "qBn": "কাবা ঘরের ভিত্তি কারা উঁচু করেছিলেন?",
+   "qEn": "Who raised the foundations of the Kaaba?",
+   "optsBn": [
+    "আদম ও শীস (আ.)",
+    "ইবরাহীম ও ইসমাঈল (আ.)",
+    "মূসা ও হারূন (আ.)",
+    "দাউদ ও সুলাইমান (আ.)"
+   ],
+   "optsEn": [
+    "Adam and Shith (AS)",
+    "Ibrahim and Ismail (AS)",
+    "Musa and Harun (AS)",
+    "Dawud and Sulayman (AS)"
+   ],
+   "ans": 1,
+   "ref": "Quran 2:127",
+   "cat": "prophets",
+   "diff": "medium"
+  },
+  {
+   "qBn": "ঈসা (আ.)-এর মায়ের নাম কী?",
+   "qEn": "What is the name of the mother of Isa (AS)?",
+   "optsBn": [
+    "আসিয়া",
+    "হাজেরা",
+    "মারইয়াম",
+    "খাদীজা"
+   ],
+   "optsEn": [
+    "Asiyah",
+    "Hajar",
+    "Maryam",
+    "Khadijah"
+   ],
+   "ans": 2,
+   "ref": "Quran 3:45; 19:16-21",
+   "cat": "prophets",
+   "diff": "easy"
+  },
+  {
+   "qBn": "কোন নবীকে পাখিদের ভাষা শিক্ষা দেওয়া হয়েছিল?",
+   "qEn": "Which prophet was taught the speech of birds?",
+   "optsBn": [
+    "সুলাইমান (আ.)",
+    "ইউনুস (আ.)",
+    "ইয়াহইয়া (আ.)",
+    "যাকারিয়া (আ.)"
+   ],
+   "optsEn": [
+    "Sulayman (AS)",
+    "Yunus (AS)",
+    "Yahya (AS)",
+    "Zakariya (AS)"
+   ],
+   "ans": 0,
+   "ref": "Quran 27:16",
+   "cat": "prophets",
+   "diff": "medium"
+  },
+  {
+   "qBn": "কুরআনে নাম ধরে সবচেয়ে বেশি উল্লেখ করা নবী কে?",
+   "qEn": "Which prophet is mentioned by name most often in the Quran?",
+   "optsBn": [
+    "ইবরাহীম (আ.)",
+    "ঈসা (আ.)",
+    "মূসা (আ.)",
+    "নূহ (আ.)"
+   ],
+   "optsEn": [
+    "Ibrahim (AS)",
+    "Isa (AS)",
+    "Musa (AS)",
+    "Nuh (AS)"
+   ],
+   "ans": 2,
+   "ref": "Quran (Musa is named more than any other prophet)",
+   "cat": "prophets",
+   "diff": "hard"
+  },
+  {
+   "qBn": "হিজরত কোন খ্রিস্টাব্দে সংঘটিত হয়েছিল?",
+   "qEn": "In which year CE did the Hijrah take place?",
+   "optsBn": [
+    "৫৭০",
+    "৬১০",
+    "৬২২",
+    "৬৩২"
+   ],
+   "optsEn": [
+    "570",
+    "610",
+    "622",
+    "632"
+   ],
+   "ans": 2,
+   "ref": "Seerah; 1 AH",
+   "cat": "history",
+   "diff": "easy"
+  },
+  {
+   "qBn": "বদরের যুদ্ধ কোন হিজরি সনে ও কোন মাসে হয়েছিল?",
+   "qEn": "In which Hijri year and month was the Battle of Badr?",
+   "optsBn": [
+    "১ হিজরি, মুহাররম",
+    "২ হিজরি, রমজান",
+    "৩ হিজরি, শাওয়াল",
+    "৫ হিজরি, যিলকদ"
+   ],
+   "optsEn": [
+    "1 AH, Muharram",
+    "2 AH, Ramadan",
+    "3 AH, Shawwal",
+    "5 AH, Dhul-Qa'dah"
+   ],
+   "ans": 1,
+   "ref": "Seerah; Quran 8 (Surah Al-Anfal)",
+   "cat": "history",
+   "diff": "medium"
+  },
+  {
+   "qBn": "মক্কা বিজয় কোন হিজরি সনে হয়েছিল?",
+   "qEn": "In which Hijri year was the conquest of Makkah?",
+   "optsBn": [
+    "৬ হিজরি",
+    "৭ হিজরি",
+    "৮ হিজরি",
+    "১০ হিজরি"
+   ],
+   "optsEn": [
+    "6 AH",
+    "7 AH",
+    "8 AH",
+    "10 AH"
+   ],
+   "ans": 2,
+   "ref": "Seerah",
+   "cat": "history",
+   "diff": "medium"
+  },
+  {
+   "qBn": "ইসলামের প্রথম মুয়াজ্জিন কে ছিলেন?",
+   "qEn": "Who was the first muezzin in Islam?",
+   "optsBn": [
+    "আম্মার (রা.)",
+    "বিলাল (রা.)",
+    "সালমান (রা.)",
+    "যায়েদ (রা.)"
+   ],
+   "optsEn": [
+    "Ammar (RA)",
+    "Bilal (RA)",
+    "Salman (RA)",
+    "Zayd (RA)"
+   ],
+   "ans": 1,
+   "ref": "Seerah; Sahih al-Bukhari 1149",
+   "cat": "history",
+   "diff": "easy"
+  },
+  {
+   "qBn": "ইসলামের প্রথম মসজিদ কোনটি?",
+   "qEn": "Which was the first mosque in Islam?",
+   "optsBn": [
+    "মসজিদে নববী",
+    "মসজিদে কুবা",
+    "মসজিদুল হারাম",
+    "মসজিদুল আকসা"
+   ],
+   "optsEn": [
+    "Masjid an-Nabawi",
+    "Masjid Quba",
+    "Masjid al-Haram",
+    "Masjid al-Aqsa"
+   ],
+   "ans": 1,
+   "ref": "Seerah; Quran 9:108",
+   "cat": "history",
+   "diff": "medium"
+  },
+  {
+   "qBn": "বিদায় হজের ভাষণ কোথায় ও কোন হিজরি সনে দেওয়া হয়েছিল?",
+   "qEn": "Where and in which Hijri year was the Farewell Sermon delivered?",
+   "optsBn": [
+    "মিনা, ৯ হিজরি",
+    "আরাফাহ, ১০ হিজরি",
+    "মুজদালিফা, ১০ হিজরি",
+    "মদীনা, ১১ হিজরি"
+   ],
+   "optsEn": [
+    "Mina, 9 AH",
+    "Arafah, 10 AH",
+    "Muzdalifah, 10 AH",
+    "Madinah, 11 AH"
+   ],
+   "ans": 1,
+   "ref": "Sahih Muslim 1218; Quran 5:3",
+   "cat": "history",
+   "diff": "hard"
+  }
+ ],
+ "knowledge": [
+  {
+   "id": "pillars",
+   "titleBn": "ইসলামের পাঁচ স্তম্ভ",
+   "titleEn": "Five Pillars of Islam",
+   "bodyBn": "১) শাহাদাহ — আল্লাহ ছাড়া কোনো উপাস্য নেই ও মুহাম্মাদ (সা.) তাঁর রাসূল, এই সাক্ষ্য। ২) সালাত — দৈনিক পাঁচ ওয়াক্ত। ৩) যাকাত — সম্পদের নির্দিষ্ট অংশ দরিদ্রদের দেওয়া। ৪) সাওম — রমজানের রোজা। ৫) হজ — সামর্থ্যবানদের জন্য জীবনে একবার।",
+   "bodyEn": "1) Shahadah — testimony that none is worthy of worship but Allah and Muhammad ﷺ is His Messenger. 2) Salah — five daily prayers. 3) Zakat — giving a set portion of wealth. 4) Sawm — fasting Ramadan. 5) Hajj — pilgrimage once in a lifetime for those able.",
+   "ref": "Sahih al-Bukhari 8; Sahih Muslim 16"
+  },
+  {
+   "id": "iman",
+   "titleBn": "ঈমানের ছয় বিষয়",
+   "titleEn": "Six Articles of Faith",
+   "bodyBn": "আল্লাহ, তাঁর ফেরেশতাগণ, তাঁর কিতাবসমূহ, তাঁর রাসূলগণ, আখিরাতের দিন এবং তাকদীরের ভালো-মন্দের প্রতি বিশ্বাস।",
+   "bodyEn": "Belief in Allah, His angels, His books, His messengers, the Last Day, and divine decree (qadar), its good and its bad.",
+   "ref": "Sahih Muslim 8 (Hadith Jibril)"
+  },
+  {
+   "id": "fasting",
+   "titleBn": "সাওম (রোজা) পরিচিতি",
+   "titleEn": "Fasting basics",
+   "bodyBn": "রমজান মাসে ফজর থেকে মাগরিব পর্যন্ত পানাহার ও রোজা ভঙ্গকারী বিষয় থেকে বিরত থাকা ফরজ। অসুস্থ ও মুসাফিরের জন্য ছাড় ও কাযার বিধান কুরআনে বর্ণিত।",
+   "bodyEn": "Fasting Ramadan from Fajr to Maghrib, abstaining from food, drink and other invalidators, is obligatory. Concessions for the ill and travellers, with making up missed days, are in the Quran.",
+   "ref": "Quran 2:183-185"
+  },
+  {
+   "id": "zakat",
+   "titleBn": "যাকাত পরিচিতি",
+   "titleEn": "Zakat basics",
+   "bodyBn": "নিসাব পরিমাণ সম্পদ এক চন্দ্রবছর থাকলে সাধারণত ২.৫% যাকাত দিতে হয়। যাকাতের খাতসমূহ কুরআন ৯:৬০-এ বর্ণিত। হিসাবের জন্য অ্যাপের যাকাত ক্যালকুলেটর ব্যবহার করুন এবং সন্দেহে আলেমের পরামর্শ নিন।",
+   "bodyEn": "Zakat is generally 2.5% of qualifying wealth held for a lunar year above the nisab. Eligible recipients are listed in Quran 9:60. Use the in-app calculator and consult a scholar when unsure.",
+   "ref": "Quran 9:60; Sunan Abi Dawud 1573"
+  },
+  {
+   "id": "hajj",
+   "titleBn": "হজ ও উমরাহ পরিচিতি",
+   "titleEn": "Hajj and Umrah basics",
+   "bodyBn": "হজ জিলহজ মাসে নির্দিষ্ট দিনসমূহে মক্কায় আদায় করা হয় — ইহরাম, আরাফাতে অবস্থান, তাওয়াফ, সা'ঈসহ। উমরাহ বছরের যেকোনো সময় করা যায় — ইহরাম, তাওয়াফ, সা'ঈ ও চুল কাটা।",
+   "bodyEn": "Hajj is performed in Makkah on set days of Dhul-Hijjah — ihram, standing at Arafah, tawaf, sa'i and more. Umrah can be done any time of year — ihram, tawaf, sa'i and cutting the hair.",
+   "ref": "Quran 2:196-203; Sahih Muslim 1218"
+  },
+  {
+   "id": "seerah",
+   "titleBn": "সীরাত: সংক্ষিপ্ত পরিচিতি",
+   "titleEn": "Seerah: brief introduction",
+   "bodyBn": "মুহাম্মাদ (সা.) মক্কায় জন্মগ্রহণ করেন, ৪০ বছর বয়সে নবুওয়াত লাভ করেন, ১৩ বছর মক্কায় ও ১০ বছর মদীনায় দাওয়াত দেন। তাঁর জীবন মুসলিমদের জন্য উত্তম আদর্শ। বিস্তারিত নির্ভরযোগ্য সীরাত গ্রন্থ থেকে পড়ুন।",
+   "bodyEn": "Muhammad ﷺ was born in Makkah, received prophethood at 40, called people for 13 years in Makkah and 10 in Madinah. His life is the best example for Muslims. Read detailed, reliable Seerah books for more.",
+   "ref": "Quran 33:21"
+  },
+  {
+   "id": "prophets",
+   "titleBn": "নবী-রাসূলগণের পরিচয়",
+   "titleEn": "The Prophets of Islam",
+   "bodyBn": "কুরআনে ২৫ জন নবীর নাম উল্লেখ আছে — আদম, ইদরীস, নূহ, হূদ, সালিহ, ইবরাহীম, লূত, ইসমাঈল, ইসহাক, ইয়াকূব, ইউসুফ, আইয়ূব, শুআইব, মূসা, হারূন, যুল-কিফল, দাউদ, সুলাইমান, ইলইয়াস, আল-ইয়াসা, ইউনুস, যাকারিয়্যা, ইয়াহইয়া, ঈসা ও মুহাম্মাদ (সকলের উপর শান্তি বর্ষিত হোক)। তাঁদের মধ্যে পাঁচজনকে বলা হয় উলুল আযম (দৃঢ় সংকল্পের অধিকারী): নূহ, ইবরাহীম, মূসা, ঈসা ও মুহাম্মাদ (আ.)। সব নবীই একই মূল বার্তা এনেছেন — এক আল্লাহর ইবাদত। মুসলিমরা সকল নবীর উপর ঈমান রাখেন এবং কারো মধ্যে পার্থক্য করেন না (২:২৮৫)।",
+   "bodyEn": "The Quran names 25 prophets — Adam, Idris, Nuh, Hud, Salih, Ibrahim, Lut, Isma'il, Ishaq, Ya'qub, Yusuf, Ayyub, Shu'ayb, Musa, Harun, Dhul-Kifl, Dawud, Sulayman, Ilyas, Al-Yasa', Yunus, Zakariyya, Yahya, 'Isa and Muhammad (peace be upon them all). Five are called Ulul-'Azm (of firm resolve): Nuh, Ibrahim, Musa, 'Isa and Muhammad. All brought the same core message — worship of Allah alone. Muslims believe in all of them without distinction (2:285).",
+   "ref": "Quran 6:83-86; 33:7; 2:285"
+  },
+  {
+   "id": "sahabah",
+   "titleBn": "সাহাবীগণ (রা.)",
+   "titleEn": "The Companions (Sahabah)",
+   "bodyBn": "সাহাবী হলেন সেই ব্যক্তি যিনি ঈমান অবস্থায় নবী মুহাম্মাদ (সা.)-এর সাক্ষাৎ পেয়েছেন এবং ঈমান অবস্থায়ই মৃত্যুবরণ করেছেন। নবী (সা.)-এর পর মুসলিম উম্মাহর নেতৃত্ব দেন খুলাফায়ে রাশিদীন — আবু বকর, উমর, উসমান ও আলী (রা.)। জান্নাতের সুসংবাদপ্রাপ্ত দশজন সাহাবীর (আশারায়ে মুবাশশারা) কথা হাদীসে এসেছে। সাহাবীগণ কুরআন সংরক্ষণ, হাদীস বর্ণনা ও ইসলাম প্রচারে অগ্রণী ভূমিকা রেখেছেন; মুসলিমরা তাঁদের সকলকে সম্মান করেন।",
+   "bodyEn": "A Sahabi is one who met the Prophet Muhammad ﷺ as a believer and died as a believer. After the Prophet ﷺ, leadership passed to the Khulafa ar-Rashidun — Abu Bakr, 'Umar, 'Uthman and 'Ali (may Allah be pleased with them). A hadith names ten Companions given glad tidings of Paradise (al-'Asharah al-Mubashsharah). The Companions preserved the Quran, narrated hadith and spread Islam; Muslims honour them all.",
+   "ref": "Quran 9:100; Jami at-Tirmidhi 3747"
+  },
+  {
+   "id": "history",
+   "titleBn": "ইসলামের ইতিহাসের সংক্ষিপ্ত ধারাবাহিকতা",
+   "titleEn": "A brief timeline of Islamic history",
+   "bodyBn": "৬১০ খ্রি.: হেরা গুহায় প্রথম ওহী। ৬২২: মদীনায় হিজরত (হিজরি সনের শুরু)। ৬২৪: বদর, ৬২৫: উহুদ, ৬২৭: খন্দকের যুদ্ধ। ৬২৮: হুদাইবিয়ার সন্ধি। ৬৩০: মক্কা বিজয়। ৬৩২: বিদায় হজ ও নবী (সা.)-এর ইন্তেকাল। ৬৩২–৬৬১: খুলাফায়ে রাশিদীন। এরপর উমাইয়া (৬৬১–৭৫০), আব্বাসী (৭৫০–১২৫৮) খিলাফতসহ বিভিন্ন মুসলিম শাসনামলে জ্ঞান-বিজ্ঞান, চিকিৎসা, গণিত ও স্থাপত্যে মুসলিমদের বড় অবদান রয়েছে। তারিখগুলো সাধারণ ঐতিহাসিক সূত্র অনুযায়ী; বিস্তারিত জানতে নির্ভরযোগ্য ইতিহাস গ্রন্থ পড়ুন।",
+   "bodyEn": "610 CE: first revelation in Cave Hira. 622: Hijrah to Madinah (start of the Hijri calendar). 624: Badr, 625: Uhud, 627: the Trench. 628: Treaty of Hudaybiyyah. 630: conquest of Makkah. 632: Farewell Hajj and the Prophet's ﷺ passing. 632–661: the Rashidun caliphs. Then Umayyad (661–750) and Abbasid (750–1258) caliphates and other Muslim polities, with major contributions to science, medicine, mathematics and architecture. Dates follow standard historical references; consult reliable history books for detail.",
+   "ref": "Standard seerah/history references (e.g. Ibn Hisham, Ar-Raheeq Al-Makhtum)"
+  },
+  {
+   "id": "aqeedah",
+   "titleBn": "আকীদা: ঈমানের মূলভিত্তি",
+   "titleEn": "Aqeedah: foundations of faith",
+   "bodyBn": "আকীদা মানে দৃঢ় বিশ্বাস। এর মূল হলো তাওহীদ — আল্লাহ এক, তাঁর কোনো শরীক নেই; তিনি সৃষ্টিকর্তা, রিজিকদাতা ও একমাত্র ইবাদতের যোগ্য, তাঁর নাম ও গুণাবলীতে তিনি অদ্বিতীয় (১১২:১–৪)। ঈমানের ছয়টি স্তম্ভের উপর বিশ্বাস আকীদার অংশ (দেখুন: ঈমানের ছয় স্তম্ভ)। মতভেদপূর্ণ সূক্ষ্ম বিষয়ে নিজের মাযহাব/বিশ্বস্ত আলেমের অনুসরণ করুন; এখানে শুধু সর্বসম্মত মূলনীতি দেওয়া হয়েছে।",
+   "bodyEn": "Aqeedah means firm belief. Its core is Tawhid — Allah is One with no partner; He is the Creator and Provider, alone worthy of worship, unique in His names and attributes (112:1–4). Belief in the six articles of faith is part of aqeedah (see that article). For finer disputed matters follow your school/trusted scholars; only agreed foundations are given here.",
+   "ref": "Quran 112:1-4; Sahih Muslim 8 (Hadith Jibril)"
+  }
+ ],
+ "events": [
+  {
+   "hm": 1,
+   "hd": 1,
+   "bn": "হিজরি নববর্ষ",
+   "en": "Islamic New Year"
+  },
+  {
+   "hm": 1,
+   "hd": 10,
+   "bn": "আশুরা (১০ মুহাররম)",
+   "en": "Ashura (10 Muharram)"
+  },
+  {
+   "hm": 3,
+   "hd": 12,
+   "bn": "রবিউল আউয়াল ১২ (ঐতিহাসিক তারিখ)",
+   "en": "12 Rabi al-Awwal (historical date)"
+  },
+  {
+   "hm": 7,
+   "hd": 27,
+   "bn": "ইসরা ও মিরাজ (প্রচলিত তারিখ)",
+   "en": "Isra and Mi'raj (commonly cited date)"
+  },
+  {
+   "hm": 9,
+   "hd": 1,
+   "bn": "রমজান শুরু (চাঁদ দেখা সাপেক্ষে)",
+   "en": "Ramadan begins (subject to moon sighting)"
+  },
+  {
+   "hm": 9,
+   "hd": 21,
+   "bn": "লাইলাতুল কদর অনুসন্ধান (শেষ দশক, বিজোড় রাত)",
+   "en": "Seek Laylat al-Qadr (last ten, odd nights)"
+  },
+  {
+   "hm": 10,
+   "hd": 1,
+   "bn": "ঈদুল ফিতর (চাঁদ দেখা সাপেক্ষে)",
+   "en": "Eid al-Fitr (subject to moon sighting)"
+  },
+  {
+   "hm": 12,
+   "hd": 9,
+   "bn": "আরাফার দিন",
+   "en": "Day of Arafah"
+  },
+  {
+   "hm": 12,
+   "hd": 10,
+   "bn": "ঈদুল আযহা",
+   "en": "Eid al-Adha"
+  }
+ ],
+ "ramadan": [
+  {
+   "id": "fasting-rules",
+   "titleBn": "রোজার বিধান ও ছাড়",
+   "titleEn": "Fasting rules and exemptions",
+   "bodyBn": "রমজানের রোজা প্রাপ্তবয়স্ক সুস্থ মুসলিমের উপর ফরজ: ফজর থেকে মাগরিব পর্যন্ত পানাহার ও স্ত্রী-সহবাস থেকে বিরত থাকা। অসুস্থ, মুসাফির, গর্ভবতী/স্তন্যদানকারী নারী ও ঋতুবতী নারীর জন্য ছাড় আছে — পরে কাজা আদায় করতে হয়; স্থায়ীভাবে অক্ষম হলে ফিদইয়া (মিসকীন খাওয়ানো) প্রযোজ্য হতে পারে। সাহরী খাওয়া সুন্নাত এবং দেরি করে খাওয়া উত্তম; ইফতার তাড়াতাড়ি করা সুন্নাত। বিস্তারিত বিধানে নিজের মাযহাব/আলেমের পরামর্শ নিন।",
+   "bodyEn": "Fasting Ramadan is obligatory for adult, healthy Muslims: abstaining from food, drink and marital relations from Fajr to Maghrib. The ill, travellers, pregnant/breastfeeding women and menstruating women are exempt and make up the days later; those permanently unable may owe fidyah (feeding the poor). Suhoor is Sunnah and delaying it is recommended; hastening iftar is Sunnah. For detailed rulings consult your school/scholar.",
+   "ref": "Quran 2:183-185; Sahih al-Bukhari 1923 (suhoor)"
+  },
+  {
+   "id": "laylatul-qadr",
+   "titleBn": "লাইলাতুল কদর",
+   "titleEn": "Laylatul Qadr (Night of Decree)",
+   "bodyBn": "লাইলাতুল কদর হাজার মাসের চেয়ে উত্তম; এ রাতে কুরআন নাযিল শুরু হয়। নবী (সা.) রমজানের শেষ দশকের বেজোড় রাতে এটি তালাশ করতে বলেছেন। এ রাতের বিশেষ দোয়া: “আল্লাহুম্মা ইন্নাকা আফুউন কারীম, তুহিব্বুল আফওয়া ফা‘ফু আন্নী” (দোয়া বিভাগে দেখুন)। শেষ দশকে ইতিকাফ করা সুন্নাত।",
+   "bodyEn": "Laylatul Qadr is better than a thousand months; the Quran began to be revealed on this night. The Prophet ﷺ instructed seeking it in the odd nights of the last ten of Ramadan. Its special dua is “Allahumma innaka 'Afuwwun Karim, tuhibbul-'afwa fa'fu 'anni” (see the Dua section). I'tikaf in the last ten days is Sunnah.",
+   "ref": "Quran 97:1-5; Sahih al-Bukhari 2014, 2020; Jami at-Tirmidhi 3513"
+  },
+  {
+   "id": "tarawih",
+   "titleBn": "তারাবীহ সালাত",
+   "titleEn": "Tarawih prayer",
+   "bodyBn": "রমজানের রাতে ইশার পর জামাতে তারাবীহ পড়া সুন্নাত। নবী (সা.) কয়েক রাত জামাতে পড়িয়েছিলেন; পরে উমর (রা.)-এর যুগে নিয়মিত জামাত চালু হয়। রাকাত সংখ্যা নিয়ে মাযহাবসমূহে মতভেদ আছে (সাধারণত ৮ বা ২০ রাকাত পড়া হয়) — নিজের মসজিদ/মাযহাব অনুসরণ করুন এবং এ নিয়ে বিবাদ এড়িয়ে চলুন। বিতরসহ শেষ করা হয়।",
+   "bodyEn": "Tarawih after Isha in Ramadan, prayed in congregation, is Sunnah. The Prophet ﷺ led it in congregation for some nights; regular congregation was established in 'Umar's (RA) time. Schools differ on the number of rak'ahs (commonly 8 or 20) — follow your mosque/school and avoid disputes over it. It concludes with Witr.",
+   "ref": "Sahih al-Bukhari 2010; Sahih Muslim 761"
+  },
+  {
+   "id": "eid",
+   "titleBn": "ঈদুল ফিতরের প্রস্তুতি",
+   "titleEn": "Preparing for Eid al-Fitr",
+   "bodyBn": "শাওয়ালের ১ তারিখ ঈদুল ফিতর। ঈদের সালাতের আগে ফিতরা (সাদাকাতুল ফিতর) আদায় করা ওয়াজিব/ফরজ (মাযহাবভেদে) — পরিমাণ ও মাধ্যম স্থানীয় আলেমের কাছ থেকে জেনে নিন। ঈদের দিন গোসল, সুন্দর পোশাক, সুগন্ধি, ঈদগাহে যাওয়ার আগে খেজুর খাওয়া এবং এক পথে গিয়ে অন্য পথে ফেরা সুন্নাত। আত্মীয়-স্বজন ও গরিবদের খোঁজ নিন।",
+   "bodyEn": "Eid al-Fitr falls on 1 Shawwal. Zakat al-Fitr must be paid before the Eid prayer (its exact ruling/amount varies by school — ask local scholars). Ghusl, good clothes, perfume, eating dates before going out, and returning by a different route are Sunnah. Remember relatives and the poor.",
+   "ref": "Sahih al-Bukhari 953, 1503; Sahih Muslim 984"
+  }
+ ],
+ "hajj": [
+  {
+   "id": "ihram",
+   "titleBn": "ইহরাম",
+   "titleEn": "Ihram",
+   "whenBn": "মীকাত থেকে",
+   "whenEn": "From the miqat",
+   "bodyBn": "মীকাতে পৌঁছানোর আগেই গোসল করে ইহরামের পোশাক পরুন (পুরুষ: সেলাইবিহীন দুই কাপড়; নারী: স্বাভাবিক পর্দার পোশাক, মুখ ও হাত খোলা রাখা নিয়ে মাযহাবভেদে মতভেদ আছে)। হজ/উমরার নিয়ত করে তালবিয়া পড়ুন: “লাব্বাইক আল্লাহুম্মা লাব্বাইক…”। ইহরাম অবস্থায় সুগন্ধি, চুল/নখ কাটা, শিকার, বিবাহের প্রস্তাব ইত্যাদি নিষিদ্ধ।",
+   "bodyEn": "Before the miqat, perform ghusl and wear ihram (men: two unstitched cloths; women: normal modest dress — schools differ on face/hands). Make intention for Hajj/Umrah and recite the talbiyah: “Labbayk Allahumma labbayk…”. In ihram, perfume, cutting hair/nails, hunting and marriage proposals are prohibited.",
+   "ref": "Sahih al-Bukhari 1549 (talbiyah); Sahih Muslim 1184"
+  },
+  {
+   "id": "tawaf",
+   "titleBn": "তাওয়াফ",
+   "titleEn": "Tawaf",
+   "whenBn": "মক্কায় পৌঁছে",
+   "whenEn": "On arrival in Makkah",
+   "bodyBn": "কাবা শরীফকে বাম দিকে রেখে হাজরে আসওয়াদ থেকে শুরু করে সাত চক্কর তাওয়াফ করুন। সম্ভব হলে হাজরে আসওয়াদে চুম্বন/ইশারা করুন, ভিড়ে ধাক্কাধাক্কি করবেন না। তাওয়াফ শেষে মাকামে ইবরাহীমের পেছনে দুই রাকাত সালাত আদায় করুন (জায়গা না পেলে মসজিদের যেকোনো স্থানে)।",
+   "bodyEn": "Circle the Kaaba seven times keeping it on your left, starting at the Black Stone. Kiss or gesture to the Black Stone if possible; do not push in crowds. After tawaf pray two rak'ahs behind Maqam Ibrahim (or anywhere in the mosque if crowded).",
+   "ref": "Quran 22:29; Sahih Muslim 1218 (Farewell Hajj description)"
+  },
+  {
+   "id": "sai",
+   "titleBn": "সাঈ",
+   "titleEn": "Sa'i",
+   "whenBn": "তাওয়াফের পর",
+   "whenEn": "After tawaf",
+   "bodyBn": "সাফা পাহাড় থেকে শুরু করে সাফা ও মারওয়ার মধ্যে সাতবার যাওয়া-আসা করুন (সাফা→মারওয়া এক, মারওয়া→সাফা দুই — এভাবে মারওয়ায় শেষ)। সবুজ চিহ্নের মাঝে পুরুষদের জন্য হালকা দৌড় সুন্নাত। এটি হাজেরা (আ.)-এর পানি খোঁজার স্মৃতি।",
+   "bodyEn": "Walk between Safa and Marwah seven times starting at Safa (Safa→Marwah counts one, ending at Marwah). Men jog lightly between the green markers. This commemorates Hajar's (AS) search for water.",
+   "ref": "Quran 2:158; Sahih Muslim 1218"
+  },
+  {
+   "id": "umrah-end",
+   "titleBn": "উমরার সমাপ্তি (হালক/তাকসীর)",
+   "titleEn": "Completing Umrah (halq/taqsir)",
+   "whenBn": "সাঈ শেষে",
+   "whenEn": "After sa'i",
+   "bodyBn": "মাথা মুণ্ডন (হালক) বা চুল ছোট (তাকসীর) করলে উমরা সম্পন্ন হয় এবং ইহরামের নিষেধাজ্ঞা শেষ হয়। নারীরা আঙুলের এক কর পরিমাণ চুল কাটবেন। তামাত্তু হজে এরপর হজের দিনগুলো পর্যন্ত সাধারণ পোশাকে থাকা যায়।",
+   "bodyEn": "Shaving (halq) or shortening the hair (taqsir) completes Umrah and ends ihram restrictions. Women trim a fingertip's length. In Tamattu' Hajj one then stays in normal clothes until the Hajj days.",
+   "ref": "Sahih al-Bukhari 1727; Sahih Muslim 1218"
+  },
+  {
+   "id": "mina-8",
+   "titleBn": "৮ জিলহজ — মিনা",
+   "titleEn": "8 Dhul-Hijjah — Mina",
+   "whenBn": "তারবিয়ার দিন",
+   "whenEn": "Day of Tarwiyah",
+   "bodyBn": "৮ জিলহজ হজের ইহরাম বেঁধে মিনায় যান। সেখানে যোহর থেকে ফজর পর্যন্ত পাঁচ ওয়াক্ত সালাত কসর করে (দুই রাকাত) নিজ নিজ ওয়াক্তে আদায় করুন এবং রাত যাপন করুন।",
+   "bodyEn": "On 8 Dhul-Hijjah enter ihram for Hajj and go to Mina. Pray the five prayers there shortened (two rak'ahs) at their times, from Dhuhr to Fajr, and spend the night.",
+   "ref": "Sahih Muslim 1218"
+  },
+  {
+   "id": "arafah",
+   "titleBn": "৯ জিলহজ — আরাফাহ",
+   "titleEn": "9 Dhul-Hijjah — Arafah",
+   "whenBn": "হজের মূল দিন",
+   "whenEn": "The main day of Hajj",
+   "bodyBn": "৯ জিলহজ সূর্যোদয়ের পর আরাফাতের ময়দানে যান। যোহর ও আসর একসাথে কসর করে আদায় করুন, তারপর সূর্যাস্ত পর্যন্ত দোয়া, যিকির ও তওবায় মগ্ন থাকুন — “হজ হলো আরাফাহ”। সূর্যাস্তের আগে আরাফাহ ছাড়বেন না। এদিন রোজা রাখা হাজীদের জন্য সুন্নাত নয়।",
+   "bodyEn": "After sunrise on 9 Dhul-Hijjah go to the plain of Arafah. Pray Dhuhr and Asr combined and shortened, then devote the time until sunset to dua, dhikr and repentance — “Hajj is Arafah”. Do not leave before sunset. Fasting this day is not Sunnah for pilgrims.",
+   "ref": "Jami at-Tirmidhi 889; Sahih Muslim 1218, 1348"
+  },
+  {
+   "id": "muzdalifah",
+   "titleBn": "মুযদালিফায় রাত",
+   "titleEn": "Night at Muzdalifah",
+   "whenBn": "৯ জিলহজ রাতে",
+   "whenEn": "Night of 9 Dhul-Hijjah",
+   "bodyBn": "সূর্যাস্তের পর মুযদালিফায় গিয়ে মাগরিব ও ইশা একসাথে আদায় করুন, রাত যাপন করুন এবং ফজর পড়ে আলো ফোটা পর্যন্ত দোয়া করুন। এখান থেকে কঙ্কর সংগ্রহ করা যায় (মিনা থেকেও নেওয়া যায়)। দুর্বলদের জন্য মধ্যরাতের পর মিনায় যাওয়ার অনুমতি আছে।",
+   "bodyEn": "After sunset proceed to Muzdalifah, pray Maghrib and Isha combined, spend the night, pray Fajr and make dua until light spreads. Pebbles may be collected here (or in Mina). The weak may leave for Mina after midnight.",
+   "ref": "Quran 2:198; Sahih Muslim 1218"
+  },
+  {
+   "id": "rami-10",
+   "titleBn": "১০ জিলহজ — জামরাতুল আকাবায় কঙ্কর",
+   "titleEn": "10 Dhul-Hijjah — Stoning Jamrat al-Aqabah",
+   "whenBn": "ঈদের দিন",
+   "whenEn": "Day of Eid",
+   "bodyBn": "মিনায় ফিরে বড় জামরায় (জামরাতুল আকাবা) সাতটি কঙ্কর নিক্ষেপ করুন, প্রতিবার “আল্লাহু আকবার” বলুন। এরপর তালবিয়া বন্ধ। কঙ্কর মারার পর অধিকাংশ নিষেধাজ্ঞা উঠে যায় (স্ত্রী-সহবাস ছাড়া)।",
+   "bodyEn": "Back in Mina, throw seven pebbles at the large jamrah (Jamrat al-Aqabah), saying “Allahu Akbar” with each. Talbiyah then stops. After stoning, most ihram restrictions lift (except marital relations).",
+   "ref": "Sahih Muslim 1218, 1297"
+  },
+  {
+   "id": "sacrifice",
+   "titleBn": "কুরবানি",
+   "titleEn": "Sacrifice (Hady)",
+   "whenBn": "১০ জিলহজ",
+   "whenEn": "10 Dhul-Hijjah",
+   "bodyBn": "তামাত্তু ও কিরান হাজীদের জন্য হাদী (কুরবানি) ওয়াজিব; সামর্থ্য না থাকলে রোজার বিধান আছে (হজে ৩ দিন ও বাড়ি ফিরে ৭ দিন)। আজকাল অনুমোদিত প্রকল্পের মাধ্যমে কুরবানি করানো যায় — শুধু নির্ভরযোগ্য মাধ্যম ব্যবহার করুন।",
+   "bodyEn": "The hady (sacrifice) is obligatory for Tamattu' and Qiran pilgrims; those unable fast instead (3 days during Hajj and 7 after returning). Nowadays it is usually done through authorized projects — use only trustworthy channels.",
+   "ref": "Quran 2:196; Sahih Muslim 1218"
+  },
+  {
+   "id": "halq",
+   "titleBn": "হালক/তাকসীর",
+   "titleEn": "Halq / Taqsir",
+   "whenBn": "কুরবানির পর",
+   "whenEn": "After sacrifice",
+   "bodyBn": "মাথা মুণ্ডন বা চুল ছোট করুন। এরপর গোসল করে সাধারণ পোশাক পরা যায়। তাওয়াফে ইফাদার পর সব নিষেধাজ্ঞা সম্পূর্ণ শেষ হয়।",
+   "bodyEn": "Shave or shorten the hair. Then bathe and wear normal clothes. After Tawaf al-Ifadah all restrictions end completely.",
+   "ref": "Quran 48:27; Sahih Muslim 1218"
+  },
+  {
+   "id": "tawaf-ifadah",
+   "titleBn": "তাওয়াফে ইফাদা ও সাঈ",
+   "titleEn": "Tawaf al-Ifadah and Sa'i",
+   "whenBn": "১০ জিলহজ বা পরে",
+   "whenEn": "10 Dhul-Hijjah or later",
+   "bodyBn": "মক্কায় গিয়ে তাওয়াফে ইফাদা (হজের ফরজ তাওয়াফ) করুন। তামাত্তু হাজীকে আবার সাঈ করতে হয়; কিরান/ইফরাদে আগের সাঈ যথেষ্ট হতে পারে (মাযহাবভেদে মতভেদ আছে)। এরপর মিনায় ফিরুন।",
+   "bodyEn": "Go to Makkah for Tawaf al-Ifadah (the obligatory tawaf of Hajj). Tamattu' pilgrims perform sa'i again; for Qiran/Ifrad the earlier sa'i may suffice (schools differ). Then return to Mina.",
+   "ref": "Quran 22:29; Sahih Muslim 1218"
+  },
+  {
+   "id": "tashriq",
+   "titleBn": "তাশরীকের দিনগুলো (১১–১৩ জিলহজ)",
+   "titleEn": "Days of Tashriq (11–13 Dhul-Hijjah)",
+   "whenBn": "মিনায় অবস্থান",
+   "whenEn": "Staying in Mina",
+   "bodyBn": "মিনায় রাত যাপন করুন এবং প্রতিদিন যোহরের পর তিন জামরায় (ছোট, মাঝারি, বড়) সাতটি করে কঙ্কর মারুন; প্রথম দুটিতে দোয়ার জন্য থামুন। ১২ তারিখে সূর্যাস্তের আগে মিনা ছাড়া যায়; থাকলে ১৩ তারিখেও কঙ্কর মারতে হয়।",
+   "bodyEn": "Spend the nights in Mina and stone the three jamarat (small, middle, large) with seven pebbles each after Dhuhr daily, pausing for dua after the first two. One may leave Mina before sunset on the 12th; if staying, stone again on the 13th.",
+   "ref": "Quran 2:203; Sahih Muslim 1218"
+  },
+  {
+   "id": "wida",
+   "titleBn": "বিদায়ী তাওয়াফ",
+   "titleEn": "Farewell Tawaf",
+   "whenBn": "মক্কা ছাড়ার আগে",
+   "whenEn": "Before leaving Makkah",
+   "bodyBn": "মক্কা ত্যাগের আগে শেষ কাজ হিসেবে বিদায়ী তাওয়াফ করুন (ঋতুবতী নারীর জন্য ছাড় আছে)। এরপর হজ সম্পন্ন — আল্লাহ কবুল করুন। মদীনা যিয়ারত হজের অংশ নয়, তবে অত্যন্ত ফজিলতপূর্ণ সুন্নাত সফর।",
+   "bodyEn": "Perform the Farewell Tawaf as your last act before leaving Makkah (menstruating women are exempt). Hajj is then complete — may Allah accept it. Visiting Madinah is not part of Hajj but a highly virtuous Sunnah journey.",
+   "ref": "Sahih al-Bukhari 1755; Sahih Muslim 1327"
+  }
+ ],
+ "hajjChecklist": [
+  {
+   "id": "passport",
+   "groupBn": "কাগজপত্র",
+   "groupEn": "Documents",
+   "bn": "পাসপোর্ট ও ভিসা (কপি আলাদা রাখুন)",
+   "en": "Passport and visa (keep copies separately)"
+  },
+  {
+   "id": "tickets",
+   "groupBn": "কাগজপত্র",
+   "groupEn": "Documents",
+   "bn": "বিমান টিকিট ও হোটেল/মুয়াল্লিম তথ্য",
+   "en": "Flight tickets and hotel/muallim details"
+  },
+  {
+   "id": "vaccine",
+   "groupBn": "কাগজপত্র",
+   "groupEn": "Documents",
+   "bn": "টিকা সনদ (সৌদি নির্দেশনা অনুযায়ী)",
+   "en": "Vaccination certificate (per Saudi guidance)"
+  },
+  {
+   "id": "ihram-cloth",
+   "groupBn": "পোশাক",
+   "groupEn": "Clothing",
+   "bn": "ইহরামের কাপড় ২ সেট (পুরুষ)",
+   "en": "Two sets of ihram cloth (men)"
+  },
+  {
+   "id": "clothes",
+   "groupBn": "পোশাক",
+   "groupEn": "Clothing",
+   "bn": "সাধারণ পোশাক, আরামদায়ক স্যান্ডেল/জুতা",
+   "en": "Normal clothes, comfortable sandals/shoes"
+  },
+  {
+   "id": "unscented",
+   "groupBn": "পোশাক",
+   "groupEn": "Clothing",
+   "bn": "সুগন্ধিহীন সাবান/শ্যাম্পু (ইহরামের জন্য)",
+   "en": "Unscented soap/shampoo (for ihram)"
+  },
+  {
+   "id": "medicine",
+   "groupBn": "স্বাস্থ্য",
+   "groupEn": "Health",
+   "bn": "নিয়মিত ওষুধ ও প্রেসক্রিপশন",
+   "en": "Regular medicine and prescription"
+  },
+  {
+   "id": "sunscreen",
+   "groupBn": "স্বাস্থ্য",
+   "groupEn": "Health",
+   "bn": "রোদ থেকে সুরক্ষা (ছাতা/টুপি, পানির বোতল)",
+   "en": "Sun protection (umbrella/hat, water bottle)"
+  },
+  {
+   "id": "mask",
+   "groupBn": "স্বাস্থ্য",
+   "groupEn": "Health",
+   "bn": "মাস্ক ও হ্যান্ড স্যানিটাইজার",
+   "en": "Masks and hand sanitizer"
+  },
+  {
+   "id": "bag",
+   "groupBn": "অন্যান্য",
+   "groupEn": "Other",
+   "bn": "ছোট ব্যাগ (কঙ্কর ও জরুরি জিনিসের জন্য)",
+   "en": "Small bag (for pebbles and essentials)"
+  },
+  {
+   "id": "money",
+   "groupBn": "অন্যান্য",
+   "groupEn": "Other",
+   "bn": "নগদ রিয়াল ও ব্যাংক কার্ড",
+   "en": "Cash riyals and bank card"
+  },
+  {
+   "id": "phone",
+   "groupBn": "অন্যান্য",
+   "groupEn": "Other",
+   "bn": "ফোন, চার্জার, পাওয়ার ব্যাংক",
+   "en": "Phone, charger, power bank"
+  },
+  {
+   "id": "dua-book",
+   "groupBn": "অন্যান্য",
+   "groupEn": "Other",
+   "bn": "দোয়ার বই/অ্যাপ অফলাইনে সংরক্ষণ",
+   "en": "Dua book/app saved offline"
+  },
+  {
+   "id": "learn",
+   "groupBn": "প্রস্তুতি",
+   "groupEn": "Preparation",
+   "bn": "হজের ধাপগুলো শিখে নেওয়া ও প্রশিক্ষণ",
+   "en": "Learn the Hajj steps and attend training"
+  },
+  {
+   "id": "debts",
+   "groupBn": "প্রস্তুতি",
+   "groupEn": "Preparation",
+   "bn": "ঋণ পরিশোধ ও ক্ষমা চেয়ে নেওয়া",
+   "en": "Settle debts and seek forgiveness from people"
+  },
+  {
+   "id": "will",
+   "groupBn": "প্রস্তুতি",
+   "groupEn": "Preparation",
+   "bn": "অসিয়ত লিখে রাখা",
+   "en": "Write your will"
+  }
+ ],
+ "arabicLetters": [
+  {
+   "ar": "ا",
+   "nameBn": "আলিফ",
+   "nameEn": "Alif",
+   "soundBn": "আ (দীর্ঘ)",
+   "soundEn": "aa (long)",
+   "exampleAr": "أَسَد",
+   "exampleBn": "সিংহ",
+   "exampleEn": "lion"
+  },
+  {
+   "ar": "ب",
+   "nameBn": "বা",
+   "nameEn": "Ba",
+   "soundBn": "ব",
+   "soundEn": "b",
+   "exampleAr": "بَاب",
+   "exampleBn": "দরজা",
+   "exampleEn": "door"
+  },
+  {
+   "ar": "ت",
+   "nameBn": "তা",
+   "nameEn": "Ta",
+   "soundBn": "ত",
+   "soundEn": "t",
+   "exampleAr": "تُفَّاح",
+   "exampleBn": "আপেল",
+   "exampleEn": "apple"
+  },
+  {
+   "ar": "ث",
+   "nameBn": "ছা",
+   "nameEn": "Tha",
+   "soundBn": "ছ (জিহ্বা দাঁতে)",
+   "soundEn": "th (as in think)",
+   "exampleAr": "ثَعْلَب",
+   "exampleBn": "শিয়াল",
+   "exampleEn": "fox"
+  },
+  {
+   "ar": "ج",
+   "nameBn": "জীম",
+   "nameEn": "Jim",
+   "soundBn": "জ",
+   "soundEn": "j",
+   "exampleAr": "جَمَل",
+   "exampleBn": "উট",
+   "exampleEn": "camel"
+  },
+  {
+   "ar": "ح",
+   "nameBn": "হা",
+   "nameEn": "Ha",
+   "soundBn": "হ (গলা থেকে)",
+   "soundEn": "h (deep throat)",
+   "exampleAr": "حِصَان",
+   "exampleBn": "ঘোড়া",
+   "exampleEn": "horse"
+  },
+  {
+   "ar": "خ",
+   "nameBn": "খা",
+   "nameEn": "Kha",
+   "soundBn": "খ (গলা ঘষে)",
+   "soundEn": "kh",
+   "exampleAr": "خُبْز",
+   "exampleBn": "রুটি",
+   "exampleEn": "bread"
+  },
+  {
+   "ar": "د",
+   "nameBn": "দাল",
+   "nameEn": "Dal",
+   "soundBn": "দ",
+   "soundEn": "d",
+   "exampleAr": "دَار",
+   "exampleBn": "বাড়ি",
+   "exampleEn": "house"
+  },
+  {
+   "ar": "ذ",
+   "nameBn": "যাল",
+   "nameEn": "Dhal",
+   "soundBn": "য (জিহ্বা দাঁতে)",
+   "soundEn": "dh (as in this)",
+   "exampleAr": "ذَهَب",
+   "exampleBn": "সোনা",
+   "exampleEn": "gold"
+  },
+  {
+   "ar": "ر",
+   "nameBn": "রা",
+   "nameEn": "Ra",
+   "soundBn": "র",
+   "soundEn": "r",
+   "exampleAr": "رَجُل",
+   "exampleBn": "মানুষ/পুরুষ",
+   "exampleEn": "man"
+  },
+  {
+   "ar": "ز",
+   "nameBn": "যা",
+   "nameEn": "Zay",
+   "soundBn": "য",
+   "soundEn": "z",
+   "exampleAr": "زَهْرَة",
+   "exampleBn": "ফুল",
+   "exampleEn": "flower"
+  },
+  {
+   "ar": "س",
+   "nameBn": "সীন",
+   "nameEn": "Sin",
+   "soundBn": "স",
+   "soundEn": "s",
+   "exampleAr": "سَمَاء",
+   "exampleBn": "আকাশ",
+   "exampleEn": "sky"
+  },
+  {
+   "ar": "ش",
+   "nameBn": "শীন",
+   "nameEn": "Shin",
+   "soundBn": "শ",
+   "soundEn": "sh",
+   "exampleAr": "شَمْس",
+   "exampleBn": "সূর্য",
+   "exampleEn": "sun"
+  },
+  {
+   "ar": "ص",
+   "nameBn": "সোয়াদ",
+   "nameEn": "Sad",
+   "soundBn": "স (মোটা)",
+   "soundEn": "s (heavy)",
+   "exampleAr": "صَلَاة",
+   "exampleBn": "সালাত",
+   "exampleEn": "prayer"
+  },
+  {
+   "ar": "ض",
+   "nameBn": "দোয়াদ",
+   "nameEn": "Dad",
+   "soundBn": "দ (মোটা)",
+   "soundEn": "d (heavy)",
+   "exampleAr": "ضَوْء",
+   "exampleBn": "আলো",
+   "exampleEn": "light"
+  },
+  {
+   "ar": "ط",
+   "nameBn": "তোয়া",
+   "nameEn": "Ta",
+   "soundBn": "ত (মোটা)",
+   "soundEn": "t (heavy)",
+   "exampleAr": "طَائِر",
+   "exampleBn": "পাখি",
+   "exampleEn": "bird"
+  },
+  {
+   "ar": "ظ",
+   "nameBn": "যোয়া",
+   "nameEn": "Za",
+   "soundBn": "য (মোটা)",
+   "soundEn": "z (heavy)",
+   "exampleAr": "ظَبْي",
+   "exampleBn": "হরিণ",
+   "exampleEn": "gazelle"
+  },
+  {
+   "ar": "ع",
+   "nameBn": "আইন",
+   "nameEn": "Ayn",
+   "soundBn": "আ (গলার গভীর থেকে)",
+   "soundEn": "deep throat a",
+   "exampleAr": "عَيْن",
+   "exampleBn": "চোখ",
+   "exampleEn": "eye"
+  },
+  {
+   "ar": "غ",
+   "nameBn": "গাইন",
+   "nameEn": "Ghayn",
+   "soundBn": "গ (গলা ঘষে)",
+   "soundEn": "gh",
+   "exampleAr": "غَيْم",
+   "exampleBn": "মেঘ",
+   "exampleEn": "cloud"
+  },
+  {
+   "ar": "ف",
+   "nameBn": "ফা",
+   "nameEn": "Fa",
+   "soundBn": "ফ",
+   "soundEn": "f",
+   "exampleAr": "فِيل",
+   "exampleBn": "হাতি",
+   "exampleEn": "elephant"
+  },
+  {
+   "ar": "ق",
+   "nameBn": "ক্বাফ",
+   "nameEn": "Qaf",
+   "soundBn": "ক্ব (গভীর)",
+   "soundEn": "q (deep k)",
+   "exampleAr": "قَمَر",
+   "exampleBn": "চাঁদ",
+   "exampleEn": "moon"
+  },
+  {
+   "ar": "ك",
+   "nameBn": "কাফ",
+   "nameEn": "Kaf",
+   "soundBn": "ক",
+   "soundEn": "k",
+   "exampleAr": "كِتَاب",
+   "exampleBn": "বই",
+   "exampleEn": "book"
+  },
+  {
+   "ar": "ل",
+   "nameBn": "লাম",
+   "nameEn": "Lam",
+   "soundBn": "ল",
+   "soundEn": "l",
+   "exampleAr": "لَيْل",
+   "exampleBn": "রাত",
+   "exampleEn": "night"
+  },
+  {
+   "ar": "م",
+   "nameBn": "মীম",
+   "nameEn": "Mim",
+   "soundBn": "ম",
+   "soundEn": "m",
+   "exampleAr": "مَاء",
+   "exampleBn": "পানি",
+   "exampleEn": "water"
+  },
+  {
+   "ar": "ن",
+   "nameBn": "নূন",
+   "nameEn": "Nun",
+   "soundBn": "ন",
+   "soundEn": "n",
+   "exampleAr": "نَجْم",
+   "exampleBn": "তারা",
+   "exampleEn": "star"
+  },
+  {
+   "ar": "ه",
+   "nameBn": "হা",
+   "nameEn": "Ha",
+   "soundBn": "হ",
+   "soundEn": "h",
+   "exampleAr": "هِلَال",
+   "exampleBn": "নতুন চাঁদ",
+   "exampleEn": "crescent"
+  },
+  {
+   "ar": "و",
+   "nameBn": "ওয়াও",
+   "nameEn": "Waw",
+   "soundBn": "ও/উ (দীর্ঘ)",
+   "soundEn": "w / oo",
+   "exampleAr": "وَرْدَة",
+   "exampleBn": "গোলাপ",
+   "exampleEn": "rose"
+  },
+  {
+   "ar": "ي",
+   "nameBn": "ইয়া",
+   "nameEn": "Ya",
+   "soundBn": "ই/য় (দীর্ঘ)",
+   "soundEn": "y / ee",
+   "exampleAr": "يَد",
+   "exampleBn": "হাত",
+   "exampleEn": "hand"
+  }
+ ],
+ "vocab": [
+  {
+   "ar": "السَّلَامُ عَلَيْكُمْ",
+   "pronBn": "আসসালামু আলাইকুম",
+   "translit": "As-salamu alaykum",
+   "bn": "আপনার উপর শান্তি বর্ষিত হোক",
+   "en": "Peace be upon you"
+  },
+  {
+   "ar": "شُكْرًا",
+   "pronBn": "শুকরান",
+   "translit": "Shukran",
+   "bn": "ধন্যবাদ",
+   "en": "Thank you"
+  },
+  {
+   "ar": "نَعَمْ",
+   "pronBn": "না‘আম",
+   "translit": "Na'am",
+   "bn": "হ্যাঁ",
+   "en": "Yes"
+  },
+  {
+   "ar": "لَا",
+   "pronBn": "লা",
+   "translit": "La",
+   "bn": "না",
+   "en": "No"
+  },
+  {
+   "ar": "مَاء",
+   "pronBn": "মা",
+   "translit": "Ma'",
+   "bn": "পানি",
+   "en": "Water"
+  },
+  {
+   "ar": "خُبْز",
+   "pronBn": "খুবয",
+   "translit": "Khubz",
+   "bn": "রুটি",
+   "en": "Bread"
+  },
+  {
+   "ar": "بَيْت",
+   "pronBn": "বাইত",
+   "translit": "Bayt",
+   "bn": "বাড়ি/ঘর",
+   "en": "House"
+  },
+  {
+   "ar": "مَسْجِد",
+   "pronBn": "মাসজিদ",
+   "translit": "Masjid",
+   "bn": "মসজিদ",
+   "en": "Mosque"
+  },
+  {
+   "ar": "كِتَاب",
+   "pronBn": "কিতাব",
+   "translit": "Kitab",
+   "bn": "বই",
+   "en": "Book"
+  },
+  {
+   "ar": "قَلَم",
+   "pronBn": "কলাম",
+   "translit": "Qalam",
+   "bn": "কলম",
+   "en": "Pen"
+  },
+  {
+   "ar": "بَاب",
+   "pronBn": "বাব",
+   "translit": "Bab",
+   "bn": "দরজা",
+   "en": "Door"
+  },
+  {
+   "ar": "طَرِيق",
+   "pronBn": "তারীক",
+   "translit": "Tariq",
+   "bn": "রাস্তা",
+   "en": "Road"
+  },
+  {
+   "ar": "يَوْم",
+   "pronBn": "ইয়াওম",
+   "translit": "Yawm",
+   "bn": "দিন",
+   "en": "Day"
+  },
+  {
+   "ar": "لَيْل",
+   "pronBn": "লাইল",
+   "translit": "Layl",
+   "bn": "রাত",
+   "en": "Night"
+  },
+  {
+   "ar": "صَبَاح",
+   "pronBn": "সাবাহ",
+   "translit": "Sabah",
+   "bn": "সকাল",
+   "en": "Morning"
+  },
+  {
+   "ar": "مَسَاء",
+   "pronBn": "মাসা",
+   "translit": "Masa'",
+   "bn": "সন্ধ্যা",
+   "en": "Evening"
+  },
+  {
+   "ar": "أَب",
+   "pronBn": "আব",
+   "translit": "Ab",
+   "bn": "পিতা",
+   "en": "Father"
+  },
+  {
+   "ar": "أُمّ",
+   "pronBn": "উম্ম",
+   "translit": "Umm",
+   "bn": "মাতা",
+   "en": "Mother"
+  },
+  {
+   "ar": "أَخ",
+   "pronBn": "আখ",
+   "translit": "Akh",
+   "bn": "ভাই",
+   "en": "Brother"
+  },
+  {
+   "ar": "أُخْت",
+   "pronBn": "উখত",
+   "translit": "Ukht",
+   "bn": "বোন",
+   "en": "Sister"
+  },
+  {
+   "ar": "صَدِيق",
+   "pronBn": "সদীক",
+   "translit": "Sadiq",
+   "bn": "বন্ধু",
+   "en": "Friend"
+  },
+  {
+   "ar": "طَعَام",
+   "pronBn": "তাআম",
+   "translit": "Ta'am",
+   "bn": "খাবার",
+   "en": "Food"
+  },
+  {
+   "ar": "شَاي",
+   "pronBn": "শায়",
+   "translit": "Shay",
+   "bn": "চা",
+   "en": "Tea"
+  },
+  {
+   "ar": "سَيَّارَة",
+   "pronBn": "সাইয়ারাহ",
+   "translit": "Sayyarah",
+   "bn": "গাড়ি",
+   "en": "Car"
+  },
+  {
+   "ar": "مَدْرَسَة",
+   "pronBn": "মাদরাসাহ",
+   "translit": "Madrasah",
+   "bn": "বিদ্যালয়",
+   "en": "School"
+  },
+  {
+   "ar": "طَبِيب",
+   "pronBn": "তবীব",
+   "translit": "Tabib",
+   "bn": "ডাক্তার",
+   "en": "Doctor"
+  },
+  {
+   "ar": "كَبِير",
+   "pronBn": "কাবীর",
+   "translit": "Kabir",
+   "bn": "বড়",
+   "en": "Big"
+  },
+  {
+   "ar": "صَغِير",
+   "pronBn": "সাগীর",
+   "translit": "Saghir",
+   "bn": "ছোট",
+   "en": "Small"
+  },
+  {
+   "ar": "جَمِيل",
+   "pronBn": "জামীল",
+   "translit": "Jamil",
+   "bn": "সুন্দর",
+   "en": "Beautiful"
+  },
+  {
+   "ar": "جَدِيد",
+   "pronBn": "জাদীদ",
+   "translit": "Jadid",
+   "bn": "নতুন",
+   "en": "New"
+  }
+ ],
+ "stories": [
+  {
+   "id": "adam",
+   "cat": "prophets",
+   "titleBn": "আদম (আ.) ও তাওবা",
+   "titleEn": "Adam (AS) and Repentance",
+   "bodyBn": "আল্লাহ আদম (আ.)-কে সৃষ্টি করে তাঁকে সবকিছুর নাম শিক্ষা দিলেন এবং ফেরেশতাদের তাঁকে সিজদা করতে বললেন। সবাই সিজদা করল, কিন্তু ইবলীস অহংকার করে অস্বীকার করল। আল্লাহ আদম (আ.) ও তাঁর স্ত্রীকে জান্নাতে বসবাস করতে দিলেন এবং একটি নির্দিষ্ট গাছের কাছে যেতে নিষেধ করলেন। শয়তান তাঁদের ধোঁকা দিল, ফলে তাঁরা সেই গাছ থেকে খেলেন এবং নিজেদের ভুল বুঝতে পারলেন। তাঁরা লজ্জিত হয়ে আল্লাহর কাছে ক্ষমা চাইলেন। আল্লাহ আদম (আ.)-কে তাওবার বাক্য শিক্ষা দিলেন, তাঁর তাওবা কবুল করলেন এবং তাঁদের পৃথিবীতে পাঠালেন। তিনি জানিয়ে দিলেন, যারা তাঁর হিদায়াত অনুসরণ করবে তাদের কোনো ভয় থাকবে না এবং তারা দুঃখিতও হবে না। এই ঘটনা শেখায়, মানুষ ভুল করলেও আন্তরিক তাওবা করে আল্লাহর দিকে ফিরে আসতে পারে, কারণ আল্লাহ অত্যন্ত ক্ষমাশীল ও দয়ালু। অহংকার ইবলীসকে ধ্বংস করেছিল, আর বিনয় ও অনুতাপ আদম (আ.)-কে আল্লাহর ক্ষমার পথে নিয়ে গিয়েছিল।",
+   "bodyEn": "Allah created Adam (AS), taught him the names of all things, and commanded the angels to prostrate to him. They all did, except Iblis, who refused out of arrogance. Allah settled Adam (AS) and his wife in Paradise and forbade them from approaching one particular tree. Shaytan deceived them, so they ate from it and realised their mistake. Feeling ashamed, they turned to Allah seeking forgiveness. Allah taught Adam (AS) words of repentance, accepted his repentance, and sent them down to earth. He promised that whoever follows His guidance will have no fear and will not grieve. This story teaches that even when a person makes a mistake, sincere repentance opens the way back to Allah, who is Most Forgiving and Most Merciful. Arrogance destroyed Iblis, while humility and remorse led Adam (AS) to Allah's forgiveness. It also reminds us never to despair of Allah's mercy after a sin.",
+   "ref": "Quran 2:30-39; 7:11-25",
+   "authenticityBn": "কুরআনে বর্ণিত ঘটনা। কুরআনে উল্লেখ নেই এমন বিবরণ এখানে যোগ করা হয়নি।",
+   "authenticityEn": "Quranic account. Details not specified in the Quran have not been added."
+  },
+  {
+   "id": "nuh",
+   "cat": "prophets",
+   "titleBn": "নূহ (আ.) ও মহাপ্লাবন",
+   "titleEn": "Nuh (AS) and the Great Flood",
+   "bodyBn": "নূহ (আ.) তাঁর জাতিকে বহু বছর ধরে এক আল্লাহর ইবাদতের দিকে ডেকেছিলেন। কুরআন জানায়, তিনি তাদের মাঝে এক হাজার বছরের পঞ্চাশ বছর কম সময় অবস্থান করেছিলেন, কিন্তু অল্প কিছু মানুষই ঈমান এনেছিল। অধিকাংশ লোক তাঁকে উপহাস করত এবং মূর্তিপূজা ছাড়তে রাজি হয়নি। তখন আল্লাহ নূহ (আ.)-কে তাঁর তত্ত্বাবধানে একটি নৌকা বানাতে নির্দেশ দিলেন। নৌকা বানানোর সময়ও লোকেরা তাঁকে ঠাট্টা করত, কিন্তু তিনি ধৈর্য ধরে কাজ চালিয়ে গেলেন। আল্লাহর নির্দেশে প্লাবন এলো, ঈমানদাররা নৌকায় উঠলেন এবং অবিশ্বাসীরা ডুবে গেল। নূহ (আ.)-এর এক ছেলে পাহাড়ে আশ্রয় নেওয়ার কথা বলে নৌকায় উঠল না, সেও ডুবে গেল। শেষে পানি সরে গেল এবং নৌকা জূদী পাহাড়ে থামল। এই ঘটনা শেখায়, সত্যের পথে দীর্ঘ সময় ধরে ধৈর্য ও অবিচলতা প্রয়োজন, আর মুক্তি আসে আল্লাহর আনুগত্যেই, বংশ বা সম্পর্কের জোরে নয়।",
+   "bodyEn": "Nuh (AS) called his people to worship Allah alone for many years. The Quran tells us he remained among them for a thousand years minus fifty, yet only a few believed. Most people mocked him and refused to leave idol worship. Then Allah commanded Nuh (AS) to build an ark under His watchful care. Even while he built it, people ridiculed him, but he continued patiently. When the flood came by Allah's command, the believers boarded the ark and the disbelievers drowned. One of Nuh's sons refused to board, saying he would take refuge on a mountain, and he too drowned. Finally the water subsided and the ark rested on Mount Judi. This story teaches patience and steadfastness on the path of truth over a long time, and that salvation comes through obedience to Allah, not through family ties or lineage.",
+   "ref": "Quran 11:25-49; 71:1-28; 29:14",
+   "authenticityBn": "কুরআনে বর্ণিত ঘটনা। কুরআনে উল্লেখ নেই এমন বিবরণ এখানে যোগ করা হয়নি।",
+   "authenticityEn": "Quranic account. Details not specified in the Quran have not been added."
+  },
+  {
+   "id": "ibrahim-ismail",
+   "cat": "prophets",
+   "titleBn": "ইবরাহীম ও ইসমাঈল (আ.) : কাবা নির্মাণ",
+   "titleEn": "Ibrahim and Ismail (AS): Building the Kaaba",
+   "bodyBn": "ইবরাহীম (আ.) আল্লাহর নির্দেশে তাঁর কিছু বংশধরকে পবিত্র ঘরের কাছের এক উপত্যকায় বসতি দিয়েছিলেন, যাতে তারা সালাত কায়েম করে। পরে ইবরাহীম (আ.) ও তাঁর ছেলে ইসমাঈল (আ.) একসঙ্গে কাবা ঘরের ভিত্তি উঁচু করলেন। কাজ করতে করতে তাঁরা দোয়া করলেন, হে আমাদের রব, আমাদের পক্ষ থেকে এটি কবুল করুন, নিশ্চয়ই আপনি সর্বশ্রোতা ও সর্বজ্ঞ। তাঁরা আরও দোয়া করলেন, যেন আল্লাহ তাঁদের দুজনকে মুসলিম বানান, তাঁদের বংশধরদের মধ্যে একটি অনুগত জাতি সৃষ্টি করেন এবং তাদের মধ্যে একজন রাসূল পাঠান যিনি আল্লাহর আয়াত তিলাওয়াত করবেন ও তাদের পবিত্র করবেন। পিতা ও ছেলের এই যৌথ কাজ শেখায়, ইবাদতের কাজেও বিনয়, দোয়া ও কবুল হওয়ার আশা থাকা উচিত। তাঁরা নিজেদের কাজ নিয়ে গর্ব করেননি, বরং আল্লাহর কাছে কবুলিয়াত চেয়েছেন। আজও মুসলিমরা সেই ঘরের দিকে মুখ করে সালাত আদায় করে এবং হজে সেখানে সমবেত হয়।",
+   "bodyEn": "By Allah's command, Ibrahim (AS) settled some of his descendants in a valley near the Sacred House so that they would establish prayer. Later, Ibrahim (AS) and his son Ismail (AS) together raised the foundations of the Kaaba. As they worked, they prayed: Our Lord, accept this from us; indeed You are the All-Hearing, the All-Knowing. They also prayed that Allah would make them both submissive to Him, raise from their descendants a submissive nation, and send among them a Messenger who would recite His verses to them and purify them. This shared work of father and son teaches humility, dua and hope for acceptance in acts of worship. They did not boast about their work; instead they begged Allah to accept it. Even today, Muslims face that House in prayer and gather there for Hajj.",
+   "ref": "Quran 2:127-129; 14:37; 22:26-27",
+   "authenticityBn": "কুরআনে বর্ণিত ঘটনা। কুরআনে উল্লেখ নেই এমন বিবরণ এখানে যোগ করা হয়নি।",
+   "authenticityEn": "Quranic account. Details not specified in the Quran have not been added."
+  },
+  {
+   "id": "yusuf",
+   "cat": "prophets",
+   "titleBn": "ইউসুফ (আ.) : স্বপ্ন থেকে ক্ষমা",
+   "titleEn": "Yusuf (AS): From a Dream to Forgiveness",
+   "bodyBn": "ছোটবেলায় ইউসুফ (আ.) স্বপ্নে দেখলেন এগারোটি তারা, সূর্য ও চাঁদ তাঁকে সিজদা করছে। পিতা ইয়াকুব (আ.) তাঁকে স্বপ্নটি ভাইদের না বলতে সতর্ক করলেন। তবু হিংসায় ভাইরা তাঁকে একটি কূপে ফেলে দিল। একটি কাফেলা তাঁকে তুলে মিসরে নিয়ে গেল, সেখানে তিনি বড় হলেন। অন্যায় প্রস্তাব প্রত্যাখ্যান করায় তাঁকে কারাগারে যেতে হলো, সেখানেও তিনি মানুষকে আল্লাহর দিকে ডাকতেন ও স্বপ্নের ব্যাখ্যা দিতেন। পরে বাদশাহর স্বপ্নের সঠিক ব্যাখ্যা দিয়ে তিনি মুক্তি পেলেন এবং খাদ্য সংরক্ষণের দায়িত্ব পেলেন। দুর্ভিক্ষের সময় ভাইরা খাদ্যের জন্য তাঁর কাছে এলো। শেষে তিনি নিজের পরিচয় প্রকাশ করে তাদের ক্ষমা করে দিলেন এবং বললেন, আজ তোমাদের বিরুদ্ধে কোনো অভিযোগ নেই। পরিবার আবার একত্র হলো এবং শৈশবের স্বপ্ন সত্য হলো। এই ঘটনা ধৈর্য, পবিত্রতা ও ক্ষমার মহান শিক্ষা দেয়। বিপদ যত দীর্ঘই হোক, আল্লাহর ওপর ভরসা রাখলে শেষ পরিণতি কল্যাণেরই হয়।",
+   "bodyEn": "As a boy, Yusuf (AS) dreamed that eleven stars, the sun and the moon were prostrating to him. His father Yaqub (AS) warned him not to tell the dream to his brothers. Yet out of jealousy, his brothers threw him into a well. A caravan drew him out and took him to Egypt, where he grew up. Because he refused an immoral invitation, he was sent to prison, where he still called people to Allah and interpreted dreams. Later he correctly interpreted the king's dream, was freed, and was put in charge of storing grain. During the famine, his brothers came to him for food. In the end he revealed who he was, forgave them, and said there was no blame on them that day. The family was reunited and his childhood dream came true. This story teaches patience, purity and forgiveness.",
+   "ref": "Quran, Surah Yusuf (12)",
+   "authenticityBn": "কুরআনে বর্ণিত ঘটনা। কুরআনে উল্লেখ নেই এমন বিবরণ এখানে যোগ করা হয়নি।",
+   "authenticityEn": "Quranic account. Details not specified in the Quran have not been added."
+  },
+  {
+   "id": "musa-pharaoh",
+   "cat": "prophets",
+   "titleBn": "মূসা (আ.) ও ফিরআউন",
+   "titleEn": "Musa (AS) and Pharaoh",
+   "bodyBn": "ফিরআউন বনী ইসরাঈলের ছেলে শিশুদের হত্যা করত। আল্লাহ মূসা (আ.)-এর মাকে অনুপ্রেরণা দিলেন শিশুটিকে একটি বাক্সে করে নদীতে ভাসিয়ে দিতে এবং প্রতিশ্রুতি দিলেন তাকে ফিরিয়ে দেবেন। শিশুটি ফিরআউনের ঘরেই বড় হলেন। যুবক বয়সে মিসর ছেড়ে তিনি মাদইয়ানে গেলেন, পরে ফেরার পথে আল্লাহ তাঁকে নবুওয়াত দিলেন, লাঠি ও উজ্জ্বল হাতের নিদর্শন দিলেন এবং ভাই হারূন (আ.)-কে সাহায্যকারী করলেন। মূসা (আ.) ফিরআউনকে এক আল্লাহর ইবাদত ও বনী ইসরাঈলকে মুক্তি দেওয়ার আহ্বান জানালেন। জাদুকররা নিদর্শন দেখে ঈমান আনলেও ফিরআউন অহংকারে অটল রইল। শেষে আল্লাহর নির্দেশে মূসা (আ.) লাঠি দিয়ে সমুদ্রে আঘাত করলেন, পানি ভাগ হয়ে পথ হলো, ঈমানদাররা পার হলেন এবং ফিরআউন ও তার বাহিনী ডুবে গেল। এই ঘটনা শেখায়, অত্যাচার যত শক্তিশালীই হোক, আল্লাহর সাহায্যে সত্যই জয়ী হয়। মুমিনের কাজ হলো সাহস নিয়ে সত্যের পক্ষে দাঁড়ানো এবং ফলাফল আল্লাহর হাতে ছেড়ে দেওয়া।",
+   "bodyEn": "Pharaoh used to kill the baby boys of the Children of Israel. Allah inspired the mother of Musa (AS) to place her baby in a chest and cast it into the river, promising to return him to her. The child grew up in Pharaoh's own house. As a young man he left Egypt for Madyan, and on his return journey Allah granted him prophethood, gave him the signs of the staff and the shining hand, and made his brother Harun (AS) his helper. Musa (AS) called Pharaoh to worship Allah alone and to free the Children of Israel. The magicians believed when they saw the signs, but Pharaoh remained arrogant. Finally, by Allah's command, Musa (AS) struck the sea with his staff; the water parted, the believers crossed, and Pharaoh and his army drowned. This story teaches that however powerful oppression seems, truth prevails with Allah's help.",
+   "ref": "Quran 28:3-35; 20:9-79; 26:52-68",
+   "authenticityBn": "কুরআনে বর্ণিত ঘটনা। কুরআনে উল্লেখ নেই এমন বিবরণ এখানে যোগ করা হয়নি।",
+   "authenticityEn": "Quranic account. Details not specified in the Quran have not been added."
+  },
+  {
+   "id": "yunus",
+   "cat": "prophets",
+   "titleBn": "ইউনুস (আ.) ও মাছের পেটের দোয়া",
+   "titleEn": "Yunus (AS) and the Dua in the Fish",
+   "bodyBn": "ইউনুস (আ.) রাগ করে তাঁর জাতিকে ছেড়ে চলে গিয়েছিলেন। তিনি একটি ভরা নৌকায় উঠলেন, পরে একটি বড় মাছ তাঁকে গিলে ফেলল। অন্ধকারের মধ্যে তিনি আল্লাহকে ডেকে বললেন, আপনি ছাড়া কোনো সত্য উপাস্য নেই, আপনি পবিত্র, নিশ্চয়ই আমি জালিমদের অন্তর্ভুক্ত ছিলাম। আল্লাহ তাঁর দোয়া কবুল করলেন এবং তাঁকে দুঃখ থেকে মুক্তি দিলেন। মাছ তাঁকে তীরে নিক্ষেপ করল, তিনি তখন অসুস্থ ছিলেন। আল্লাহ তাঁর ওপর একটি লতাগাছ জন্মালেন। সুস্থ হয়ে তিনি আবার তাঁর জাতির কাছে পাঠানো হলেন; তারা সংখ্যায় এক লাখ বা তার বেশি ছিল। এবার তারা ঈমান আনল এবং আল্লাহ তাদের কিছু সময়ের জন্য জীবন উপভোগ করতে দিলেন। এই ঘটনা শেখায়, বিপদে পড়ে আন্তরিকভাবে আল্লাহকে ডাকলে তিনি মুক্তি দেন, আর নিজের ভুল স্বীকার করা তাওবার প্রথম ধাপ। ইউনুস (আ.)-এর দোয়া আজও দুঃখ-কষ্টে পড়া মুমিনদের জন্য আশার আলো।",
+   "bodyEn": "Yunus (AS) left his people in anger. He boarded a laden ship, and later a great fish swallowed him. In the darkness he called upon Allah, saying: There is no true god but You; glory be to You; indeed I was among the wrongdoers. Allah answered his dua and saved him from distress. The fish cast him onto the shore while he was ill, and Allah caused a gourd plant to grow over him. After recovering, he was sent again to his people, who numbered a hundred thousand or more. This time they believed, and Allah allowed them to enjoy life for a while. This story teaches that calling upon Allah sincerely in hardship brings deliverance, and admitting one's fault is the first step of repentance. The dua of Yunus (AS) remains a light of hope for believers in distress today.",
+   "ref": "Quran 21:87-88; 37:139-148; 10:98",
+   "authenticityBn": "কুরআনে বর্ণিত ঘটনা। কুরআনে উল্লেখ নেই এমন বিবরণ এখানে যোগ করা হয়নি।",
+   "authenticityEn": "Quranic account. Details not specified in the Quran have not been added."
+  },
+  {
+   "id": "isa",
+   "cat": "prophets",
+   "titleBn": "ঈসা (আ.) ও মারইয়াম (আ.)",
+   "titleEn": "Isa (AS) and Maryam (AS)",
+   "bodyBn": "মারইয়াম (আ.) ছিলেন অত্যন্ত ইবাদতগুজার ও পবিত্র নারী। ফেরেশতারা তাঁকে সুসংবাদ দিলেন যে আল্লাহ তাঁকে একটি পুত্রসন্তান দেবেন, যার নাম হবে ঈসা ইবনে মারইয়াম। আল্লাহর কুদরতে পিতা ছাড়াই ঈসা (আ.) জন্ম নিলেন, যেমন আদম (আ.)-কে মাটি থেকে সৃষ্টি করা হয়েছিল। দোলনায় থাকা অবস্থায় শিশু ঈসা (আ.) কথা বলে নিজেকে আল্লাহর বান্দা ও নবী বলে পরিচয় দিলেন। বড় হয়ে তিনি মানুষকে এক আল্লাহর ইবাদতের দিকে ডাকলেন। আল্লাহর অনুমতিতে তিনি জন্মান্ধ ও কুষ্ঠরোগীকে সুস্থ করতেন এবং মৃতকে জীবিত করতেন। তাঁর হাওয়ারীরা ঈমান এনেছিলেন। কুরআন স্পষ্ট জানায়, তাঁকে হত্যা বা ক্রুশবিদ্ধ করা হয়নি, বরং আল্লাহ তাঁকে নিজের দিকে উঠিয়ে নিয়েছেন। এই ঘটনা শেখায়, ঈসা (আ.) আল্লাহর সম্মানিত রাসূল, কিন্তু ইবাদত একমাত্র আল্লাহরই প্রাপ্য, এবং আল্লাহ যা চান তাই করতে সক্ষম। মারইয়াম (আ.)-এর পবিত্রতা ও ধৈর্যও মুমিন নারী-পুরুষ সবার জন্য অনুকরণীয় আদর্শ হয়ে আছে।",
+   "bodyEn": "Maryam (AS) was a deeply devoted and chaste woman. The angels gave her glad tidings that Allah would grant her a son whose name would be Isa, son of Maryam. By Allah's power, Isa (AS) was born without a father, just as Adam (AS) was created from dust. While still in the cradle, the infant Isa (AS) spoke, introducing himself as the servant of Allah and a prophet. When he grew up, he called people to worship Allah alone. By Allah's permission he healed the blind and the leper and brought the dead to life. His disciples believed in him. The Quran clearly states that he was neither killed nor crucified; rather, Allah raised him to Himself. This story teaches that Isa (AS) is an honoured Messenger of Allah, but worship belongs to Allah alone, and Allah is able to do whatever He wills.",
+   "ref": "Quran 3:42-51; 19:16-36; 4:157-158",
+   "authenticityBn": "কুরআনে বর্ণিত ঘটনা। কুরআনে উল্লেখ নেই এমন বিবরণ এখানে যোগ করা হয়নি।",
+   "authenticityEn": "Quranic account. Details not specified in the Quran have not been added."
+  },
+  {
+   "id": "muhammad-hijrah",
+   "cat": "prophets",
+   "titleBn": "মুহাম্মাদ ﷺ-এর হিজরত",
+   "titleEn": "The Hijrah of Muhammad ﷺ",
+   "bodyBn": "মুহাম্মাদ ﷺ মক্কায় এতিম অবস্থায় বড় হয়েছিলেন, আল্লাহ তাঁকে আশ্রয় ও হিদায়াত দিয়েছিলেন। হেরা গুহায় প্রথম ওহী নাজিলের পর তিনি মানুষকে এক আল্লাহর ইবাদতের দিকে ডাকতে শুরু করলেন। মক্কার অনেক নেতা তাঁর বিরোধিতা করল এবং তাঁর অনুসারীদের ওপর নির্যাতন চালাল। আল্লাহর অনুমতিতে তিনি মদীনায় হিজরত করলেন। সফরে তাঁর সঙ্গী ছিলেন আবূ বকর (রা.)। গুহায় আশ্রয় নেওয়ার সময় তিনি সঙ্গীকে বলেছিলেন, দুঃখ করো না, নিশ্চয়ই আল্লাহ আমাদের সঙ্গে আছেন। কুরআন এই ঘটনার কথা উল্লেখ করেছে। মদীনায় পৌঁছালে মুসলিমরা তাঁকে আনন্দে গ্রহণ করলেন। সেখানে মসজিদ প্রতিষ্ঠিত হলো, মুহাজির ও আনসারদের মধ্যে ভ্রাতৃত্ব গড়ে উঠল এবং ইসলামী সমাজের ভিত্তি স্থাপিত হলো। হিজরত শেখায়, আল্লাহর ওপর ভরসা, ধৈর্য ও সঠিক পরিকল্পনা একসঙ্গে চললে কঠিন পথও সহজ হয়, আর সত্যের জন্য ত্যাগ কখনো বৃথা যায় না।",
+   "bodyEn": "Muhammad ﷺ grew up as an orphan in Makkah, and Allah sheltered and guided him. After the first revelation came in the cave of Hira, he began calling people to worship Allah alone. Many leaders of Makkah opposed him and persecuted his followers. By Allah's permission, he migrated to Madinah, accompanied by Abu Bakr (RA). While sheltering in the cave, he told his companion: Do not grieve; indeed Allah is with us. The Quran mentions this event. When he reached Madinah, the Muslims welcomed him with joy. A mosque was established there, brotherhood was formed between the Muhajirun and the Ansar, and the foundations of a Muslim society were laid. The Hijrah teaches that trust in Allah, patience and sound planning together make even a hard road easier, and that sacrifice for the truth is never wasted.",
+   "ref": "Quran 9:40; 93:6; Sahih al-Bukhari 3; Seerah",
+   "authenticityBn": "কুরআন ও সহীহ হাদীস-সীরাতের সংক্ষিপ্ত বর্ণনা। দুর্বল বা বিতর্কিত বিবরণ যোগ করা হয়নি।",
+   "authenticityEn": "Summary from the Quran and authentic hadith/seerah. Weak or disputed details have not been added."
+  },
+  {
+   "id": "abu-bakr",
+   "cat": "sahabah",
+   "titleBn": "আবূ বকর (রা.) : সত্যের সঙ্গী",
+   "titleEn": "Abu Bakr (RA): Companion of Truth",
+   "bodyBn": "আবূ বকর (রা.) ছিলেন রাসূলুল্লাহ ﷺ-এর সবচেয়ে ঘনিষ্ঠ বন্ধু এবং ইসলামের প্রথম যুগের ঈমানদারদের একজন। তিনি সত্যবাদিতার জন্য আস-সিদ্দীক নামে পরিচিত ছিলেন। হিজরতের সফরে তিনি রাসূলুল্লাহ ﷺ-এর একমাত্র সঙ্গী ছিলেন, কুরআনে তাঁকে দুজনের দ্বিতীয়জন বলা হয়েছে। তিনি নিজের সম্পদ আল্লাহর পথে ব্যয় করতেন এবং নির্যাতিত মুসলিম দাসদের মুক্ত করতে সাহায্য করতেন, যাঁদের মধ্যে বিলাল (রা.)-ও ছিলেন। রাসূলুল্লাহ ﷺ-এর ওফাতের পর মুসলিমরা শোকে ভেঙে পড়লে তিনি দৃঢ়ভাবে দাঁড়িয়ে কুরআনের আয়াত তিলাওয়াত করে স্মরণ করিয়ে দিলেন যে মুহাম্মাদ ﷺ একজন রাসূল, তাঁর আগেও রাসূলগণ অতীত হয়েছেন। পরে তিনি প্রথম খলীফা হলেন এবং তাঁর সময়ে কুরআন একত্রে সংকলনের কাজ শুরু হলো। তাঁর জীবন শেখায়, সত্যের প্রতি অবিচলতা, বন্ধুর প্রতি বিশ্বস্ততা ও কঠিন মুহূর্তে স্থিরতা একজন মুমিনের বড় গুণ। সম্পদ ও জীবন দিয়ে দ্বীনের সেবা করার ক্ষেত্রেও তিনি সবার জন্য উজ্জ্বল দৃষ্টান্ত।",
+   "bodyEn": "Abu Bakr (RA) was the closest friend of the Messenger of Allah ﷺ and one of the earliest believers in Islam. He was known as As-Siddiq because of his truthfulness. On the journey of Hijrah he was the Prophet's ﷺ sole companion, and the Quran calls him the second of two. He spent his wealth in Allah's cause and helped free persecuted Muslim slaves, among them Bilal (RA). When the Prophet ﷺ passed away and the Muslims were overwhelmed with grief, he stood firm and recited the verse reminding them that Muhammad ﷺ was a Messenger, and Messengers had passed away before him. He then became the first caliph, and during his time the collection of the Quran into one volume began. His life teaches steadfastness upon truth, loyalty to a friend, and calm firmness in the hardest moments.",
+   "ref": "Quran 9:40; 3:144; Sahih al-Bukhari 1241, 4986; Seerah",
+   "authenticityBn": "সহীহ হাদীস ও সীরাতের সংক্ষিপ্ত বর্ণনা। দুর্বল বর্ণনা যোগ করা হয়নি।",
+   "authenticityEn": "Summary from authentic hadith and seerah. Weak narrations have not been added."
+  },
+  {
+   "id": "umar",
+   "cat": "sahabah",
+   "titleBn": "উমর (রা.) : ন্যায়পরায়ণ খলীফা",
+   "titleEn": "Umar (RA): The Just Caliph",
+   "bodyBn": "উমর ইবনুল খাত্তাব (রা.) ছিলেন রাসূলুল্লাহ ﷺ-এর বিশিষ্ট সাহাবী, যিনি সত্যের ব্যাপারে দৃঢ়তা ও স্পষ্টবাদিতার জন্য পরিচিত ছিলেন। ইসলাম গ্রহণের পর তিনি মুসলিমদের শক্তি ও সাহসের কারণ হয়েছিলেন। আবূ বকর (রা.)-এর পর তিনি দ্বিতীয় খলীফা হলেন। তাঁর শাসনামলে মুসলিম রাষ্ট্র বিস্তৃত হলো এবং তিনি প্রশাসন, বিচারব্যবস্থা ও জনকল্যাণের কাজ সুসংগঠিত করলেন। তিনি শাসক হিসেবে নিজেকে জনগণের কাছে জবাবদিহির ঊর্ধ্বে মনে করতেন না এবং ন্যায়বিচারের জন্য বিখ্যাত ছিলেন, এ কারণেই তাঁকে আল-ফারূক বলা হয়, অর্থাৎ সত্য ও মিথ্যার মধ্যে পার্থক্যকারী। রাসূলুল্লাহ ﷺ তাঁর ও আবূ বকর ও উসমান (রা.)-এর ব্যাপারে সুসংবাদ দিয়েছিলেন। তিনি মসজিদে ফজরের সালাতে ইমামতি করার সময় আক্রান্ত হয়ে শাহাদাত বরণ করেন। তাঁর জীবন শেখায়, ক্ষমতা মানে দায়িত্ব, আর ন্যায় ও জবাবদিহি ছাড়া নেতৃত্ব অর্থহীন। দুর্বল মানুষের অধিকার রক্ষায় তাঁর দৃঢ় অবস্থান আজও শাসকদের জন্য শিক্ষণীয় উদাহরণ হয়ে আছে।",
+   "bodyEn": "Umar ibn al-Khattab (RA) was a distinguished Companion of the Messenger of Allah ﷺ, known for firmness and frankness in matters of truth. After accepting Islam, he became a source of strength and courage for the Muslims. After Abu Bakr (RA), he became the second caliph. During his rule the Muslim state expanded, and he organised administration, the judiciary and public welfare. As a ruler he never considered himself above accountability to the people, and he was famous for justice, which is why he is called Al-Faruq, the one who distinguishes truth from falsehood. The Prophet ﷺ gave glad tidings concerning him, Abu Bakr and Uthman (RA). He was martyred after being attacked while leading the Fajr prayer in the mosque. His life teaches that authority means responsibility, and leadership without justice and accountability is meaningless.",
+   "ref": "Sahih al-Bukhari 3675, 3700; Seerah and early Islamic history",
+   "authenticityBn": "সহীহ হাদীস ও নির্ভরযোগ্য ইতিহাসের সংক্ষিপ্ত বর্ণনা। জনপ্রিয় কিন্তু দুর্বল সনদের কাহিনি যোগ করা হয়নি।",
+   "authenticityEn": "Summary from authentic hadith and reliable history. Popular anecdotes with weak chains have not been added."
+  },
+  {
+   "id": "bilal",
+   "cat": "sahabah",
+   "titleBn": "বিলাল (রা.) : প্রথম মুয়াজ্জিন",
+   "titleEn": "Bilal (RA): The First Muezzin",
+   "bodyBn": "বিলাল ইবনে রাবাহ (রা.) ছিলেন হাবশা থেকে আসা একজন সাহাবী, যিনি মক্কায় দাস অবস্থায় ইসলাম গ্রহণ করেছিলেন। তাঁর মালিক ও মক্কার নেতারা তাঁকে ঈমান ছাড়তে বাধ্য করার জন্য কঠিন নির্যাতন করত, কিন্তু তিনি ধৈর্য ধরে এক আল্লাহর ওপর বিশ্বাসে অটল ছিলেন। সীরাতে বর্ণিত আছে, নির্যাতনের মধ্যেও তিনি আহাদ, আহাদ বলতেন, অর্থাৎ আল্লাহ এক, আল্লাহ এক। আবূ বকর (রা.) তাঁকে কিনে মুক্ত করে দিলেন। মদীনায় আজান প্রবর্তিত হলে রাসূলুল্লাহ ﷺ বিলাল (রা.)-কে মুয়াজ্জিন নিযুক্ত করলেন, ফলে তিনিই ইসলামের প্রথম মুয়াজ্জিন হলেন। রাসূলুল্লাহ ﷺ জানিয়েছিলেন, তিনি জান্নাতে বিলাল (রা.)-এর পদধ্বনি শুনেছেন। বিলাল (রা.)-এর জীবন শেখায়, মানুষের মর্যাদা বংশ, বর্ণ বা সম্পদে নয়, বরং ঈমান, ধৈর্য ও আল্লাহর আনুগত্যে। কঠিন পরীক্ষায় অটল থাকলে আল্লাহ সম্মান দান করেন। আজও প্রতিদিন আজানের ধ্বনি আমাদের বিলাল (রা.)-এর ত্যাগ ও ধৈর্যের কথা স্মরণ করিয়ে দেয়।",
+   "bodyEn": "Bilal ibn Rabah (RA) was a Companion from Abyssinia who accepted Islam while enslaved in Makkah. His master and the leaders of Makkah tortured him severely to force him to abandon his faith, but he remained patient and firm in his belief in Allah alone. The seerah relates that even under torture he would say: Ahad, Ahad — Allah is One, Allah is One. Abu Bakr (RA) bought him and set him free. When the adhan was instituted in Madinah, the Messenger of Allah ﷺ appointed Bilal (RA) as muezzin, making him the first muezzin in Islam. The Prophet ﷺ said that he had heard Bilal's footsteps in Paradise. Bilal's life teaches that a person's honour lies not in lineage, colour or wealth, but in faith, patience and obedience to Allah. Whoever stands firm in a hard trial, Allah grants him honour.",
+   "ref": "Sahih al-Bukhari 1149; Seerah (Ibn Hisham)",
+   "authenticityBn": "সহীহ হাদীস ও সীরাতের সংক্ষিপ্ত বর্ণনা। নির্যাতনের বিবরণে বর্ণনাভেদ থাকায় শুধু সুপরিচিত অংশটুকু রাখা হয়েছে।",
+   "authenticityEn": "Summary from authentic hadith and seerah. Reports differ on torture details, so only the well-known part is kept."
+  },
+  {
+   "id": "thirsty-dog",
+   "cat": "children",
+   "titleBn": "তৃষ্ণার্ত কুকুর ও দয়ালু নারী",
+   "titleEn": "The Thirsty Dog and the Kind Woman",
+   "bodyBn": "রাসূলুল্লাহ ﷺ সাহাবীদের একটি সুন্দর ঘটনা শুনিয়েছিলেন। এক নারী পথ দিয়ে যাচ্ছিলেন। তিনি একটি কূপের পাশে একটি কুকুর দেখলেন। কুকুরটি তৃষ্ণায় হাঁপাচ্ছিল, মনে হচ্ছিল তৃষ্ণায় সে মারা যাবে। নারীটির মনে দয়া হলো। তিনি নিজের জুতা খুললেন, ওড়না দিয়ে সেটি বাঁধলেন এবং কূপ থেকে পানি তুলে কুকুরটিকে পান করালেন। কুকুরটি পানি পেয়ে শান্ত হলো। আল্লাহ নারীটির এই দয়ার কাজে সন্তুষ্ট হলেন এবং তাঁকে ক্ষমা করে দিলেন। শিশু বন্ধুরা, এই ঘটনা থেকে আমরা শিখি, প্রাণীর প্রতিও দয়া করা আল্লাহর কাছে খুব প্রিয় কাজ। ছোট একটি ভালো কাজও আল্লাহর কাছে অনেক বড় হতে পারে, যদি তা আন্তরিক মন থেকে করা হয়। তাই আমরা পশুপাখিকে কষ্ট দেব না, তৃষ্ণার্ত প্রাণীকে পানি দেব এবং সব সৃষ্টির প্রতি দয়ালু হব। দয়া করলে আল্লাহও আমাদের প্রতি দয়া করেন।",
+   "bodyEn": "The Messenger of Allah ﷺ told his Companions a beautiful story. A woman was walking along a path when she saw a dog beside a well. The dog was panting with thirst, and it seemed it would die of thirst. The woman felt pity for it. She took off her shoe, tied it with her head-cover, drew water from the well and gave the dog a drink. The dog drank and became calm. Allah was pleased with her act of kindness and forgave her because of it. Dear children, this story teaches us that showing mercy to animals is a deed very dear to Allah. Even a small good deed can be great with Allah when it is done sincerely. So we should never hurt animals or birds; we should give water to a thirsty creature and be kind to all of Allah's creation. When we show mercy, Allah shows mercy to us.",
+   "ref": "Sahih al-Bukhari 3321",
+   "authenticityBn": "সহীহ হাদীস, শিশুদের উপযোগী করে সংক্ষেপে বলা হয়েছে। মূল হাদীসে নারীর অতীত জীবনের উল্লেখ আছে, শিশুদের জন্য তা বাদ দেওয়া হয়েছে।",
+   "authenticityEn": "Authentic (sahih) hadith, summarised for children. The original hadith mentions the woman's past life; that detail is omitted here for children."
+  }
+ ]
+}
