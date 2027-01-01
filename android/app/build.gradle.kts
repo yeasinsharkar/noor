@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "com.yeasinarafat.noor"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 37 // flutter_local_notifications + androidx.core 1.19 require SDK 37+
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
