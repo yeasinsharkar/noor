@@ -23,7 +23,9 @@ jobs:
           cache: true
       - name: Read version
         id: ver
-        run: echo "version=$(grep '^version:' pubspec.yaml | sed 's/version: *//;s/+.*//')" >> "$GITHUB_OUTPUT"
+        run: |
+          VERSION=$(grep '^version:' pubspec.yaml | sed 's/version: *//;s/+.*//')
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
       - run: flutter pub get
       - run: flutter analyze --no-fatal-infos
       - run: flutter test
